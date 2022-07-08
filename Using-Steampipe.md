@@ -23,7 +23,7 @@ cd /opt/steampipe-mod-azure-thrifty
 # Run from one of the above folders - review the Documentation on how to specify creds
 steampipe check all --export csv,html,json,md 
 ```
-## GCP
+## [GCP](https://hub.steampipe.io/plugins/turbot/gcp) and [Google Directory](https://hub.steampipe.io/plugins/turbot/googledirectory)
 ```
 cd /opt/steampipe-mod-gcp-compliance
 cd /opt/steampipe-mod-gcp-insights
@@ -31,7 +31,7 @@ cd /opt/steampipe-mod-gcp-thrifty
 # Run from one of the above folders - review the Documentation on how to specify creds
 steampipe check all --export csv,html,json,md 
 ```
-## Kubernetes
+## [Kubernetes](https://hub.steampipe.io/plugins/turbot/kubernetes)
 ```
 cd /opt/steampipe-mod-kubernetes-compliance
 cd /opt/steampipe-mod-kubernetes-insights
