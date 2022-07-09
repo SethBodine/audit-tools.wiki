@@ -1,5 +1,5 @@
 # Prepare the environment
-Python Virtual Environment has been set up - this contains python requirements 
+No prep - steampipe is installed via an install script (it's just easier that way)
 
 ## Updates
 Steampipe, Modules, and Plugins are updated at docker image start-up
