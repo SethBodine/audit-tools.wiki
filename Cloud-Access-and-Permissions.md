@@ -1,8 +1,8 @@
 # Cloud Access and Permissions
 ## AWS
 
-1. Create a Policy Group `IAM-Aura-Group` 
-2. Assign the following Policies to `IAM-Aura-Group` 
+1. Create a Policy Group `IAM-Audit-Group` 
+2. Assign the following Policies to `IAM-Audit-Group` 
 ```
 arn:aws:iam::aws:policy/ReadOnlyAccess
 arn:aws:iam::aws:policy/SecurityAudit
@@ -59,7 +59,7 @@ _Optionally_ Create and assign the [Custom Policy](https://docs.aws.amazon.com/I
     ]
 }
 ```
-3. Create IAM identity and assign to Policy Group `IAM-Aura-Group`
+3. Create IAM identity and assign to Policy Group `IAM-Audit-Group`
 4. Enable MFA (Either managed during a session with an Admin, or directly if the optional Policy is granted).
 ***
 ## Azure
