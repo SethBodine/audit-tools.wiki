@@ -17,7 +17,7 @@ The AWS Account needs to be set-up with Access Key and Secret Key, if MFA is con
 aws configure                             # May not be required
 aws sts get-session-token --serial-number arn:aws:iam::[accountnumber]:mfa/[username] --token-code code-from-token [6 Digit Code]
 aws configure                             # Update Secret and Key
-aws configure set --profile cli aws_session_token [SESSION_TOKEN_HERE] # Add temporary Session Token
+aws configure set aws_session_token [SESSION_TOKEN_HERE] # Add temporary Session Token
 aws iam generate-credential-report        # Generates IAM Credential Report
 ```
 ### Without MFA
@@ -30,5 +30,11 @@ aws iam generate-credential-report        # Generates IAM Credential Report
 ## Azure
 ### Modern Authentication Web Portal
 If your client supports Modern Auth and can instigate a browser session this is the ideal approach
+```
+az login
+```
 ### Modern Authentication Web URL
 If your client does not support, or fails to launch a browser session, you may be asked to navigate to a URL and provide a Code to Authenticate
+```
+az login --use-device-code
+```
