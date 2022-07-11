@@ -7,7 +7,7 @@
 arn:aws:iam::aws:policy/ReadOnlyAccess
 arn:aws:iam::aws:policy/SecurityAudit
 ```
-_Optionally_ Create and assign the [Custom Policy](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_examples_aws_my-sec-creds-self-manage-mfa-only.html) named IAM-Aura-MFASelfManage to allow MFA self registration
+_Optionally_ Create and assign the [Custom Policy](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_examples_aws_my-sec-creds-self-manage-mfa-only.html) named `IAM-Audit-MFASelfManage` to allow MFA self registration
 ```
 {
     "Version": "2012-10-17",
