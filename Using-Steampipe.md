@@ -5,39 +5,78 @@ No prep - steampipe is installed via an install script (it's just easier that wa
 Steampipe, Modules, and Plugins are updated at docker image start-up
 
 ## Modules
-All modules can be found in /opt/steampipe-mod-*/ Review the specific documentation for each module.
-The following examples will run **ALL** checks and benchmarks - use carefully
+All modules can be found in /opt/steampipe-mod-*/. Review the specific documentation for each module for additional information
+The following examples will run **ALL** checks and benchmarks - use carefully - and refer to the [documentation](https://steampipe.io/docs/reference/cli/check).
 ## [AWS](https://hub.steampipe.io/plugins/turbot/aws)
+### [AWS Compliance Mod](https://hub.steampipe.io/mods/turbot/aws_compliance)
 ```
 cd /opt/steampipe-mod-aws-compliance
-cd /opt/steampipe-mod-aws-insights
-cd /opt/steampipe-mod-aws-thrifty
-# Run from one of the above folders - review the Documentation on how to specify creds
-steampipe check all --export csv,html,json,md
+steampipe check all --export csv,html,json,md # CLI Documentation will cover off other file formats
 ```
-## [Azure](https://hub.steampipe.io/plugins/turbot/azuread)
+### [AWS Insights Mod](https://hub.steampipe.io/mods/turbot/aws_insights)
+```
+cd /opt/steampipe-mod-aws-insights
+steampipe dashboard --dashboard-listen network
+```
+[http://localhost:9194](http://localhost:9194)
+### [AWS Thrifty Mod](https://hub.steampipe.io/mods/turbot/aws_thrifty)
+```
+cd /opt/steampipe-mod-aws-thrifty
+steampipe dashboard --dashboard-listen network
+```
+[http://localhost:9194](http://localhost:9194)
+## [AzureAD](https://hub.steampipe.io/plugins/turbot/azuread) & [Azure](https://hub.steampipe.io/plugins/turbot/azure)
+### [Azure Compliance Mod](https://hub.steampipe.io/mods/turbot/azure_compliance)
 ```
 cd /opt/steampipe-mod-azure-compliance
-cd /opt/steampipe-mod-azure-insights
-cd /opt/steampipe-mod-azure-thrifty
-# Run from one of the above folders - review the Documentation on how to specify creds
-steampipe check all --export csv,html,json,md 
+steampipe check all --export csv,html,json,md # CLI Documentation will cover off other file formats
 ```
-## [GCP](https://hub.steampipe.io/plugins/turbot/gcp) and [Google Directory](https://hub.steampipe.io/plugins/turbot/googledirectory)
+### [Azure Insights Mod](https://hub.steampipe.io/mods/turbot/azure_insights)
+```
+cd /opt/steampipe-mod-azure-insights
+steampipe dashboard --dashboard-listen network
+```
+[http://localhost:9194](http://localhost:9194)
+
+### [Azure Thrifty Mod](https://hub.steampipe.io/mods/turbot/azure_thrifty)
+```
+cd /opt/steampipe-mod-azure-thrifty
+steampipe dashboard --dashboard-listen network
+```
+[http://localhost:9194](http://localhost:9194)
+
+## [GCP](https://hub.steampipe.io/plugins/turbot/gcp) & [Google Directory](https://hub.steampipe.io/plugins/turbot/googledirectory)
+### [GCP Compliance Mod](https://hub.steampipe.io/mods/turbot/gcp_compliance)
 ```
 cd /opt/steampipe-mod-gcp-compliance
-cd /opt/steampipe-mod-gcp-insights
-cd /opt/steampipe-mod-gcp-thrifty
-# Run from one of the above folders - review the Documentation on how to specify creds
-steampipe check all --export csv,html,json,md 
+steampipe dashboard --dashboard-listen network
 ```
+[http://localhost:9194](http://localhost:9194)
+### [GCP Insights Mod](https://hub.steampipe.io/mods/turbot/gcp_insights)
+```
+cd /opt/steampipe-mod-gcp-insights
+steampipe dashboard --dashboard-listen network
+```
+### [GCP Thrifty Mod](https://hub.steampipe.io/mods/turbot/gcp_thrifty)
+```
+cd /opt/steampipe-mod-gcp-thrifty
+steampipe dashboard --dashboard-listen network
+```
+[http://localhost:9194](http://localhost:9194)
 ## [Kubernetes](https://hub.steampipe.io/plugins/turbot/kubernetes)
+### [Kubernetes Compliance Mod](https://hub.steampipe.io/mods/turbot/kubernetes_compliance)
 ```
 cd /opt/steampipe-mod-kubernetes-compliance
-cd /opt/steampipe-mod-kubernetes-insights
-# TBC
+steampipe dashboard --dashboard-listen network
 ```
-## DNS and Web Server
+[http://localhost:9194](http://localhost:9194)
+### [Kubernetes Insights Mod](https://hub.steampipe.io/mods/turbot/kubernetes_insights)
+```
+cd /opt/steampipe-mod-kubernetes-insights
+steampipe dashboard --dashboard-listen network
+```
+[http://localhost:9194](http://localhost:9194)
+## [DNS and Web Server](https://hub.steampipe.io/plugins/turbot/net)
 ```
 cd /opt/steampipe-mod-net-insights
 steampipe check all --var 'domain_names=["FQDN1", "FQDN2"]' --export csv,html,json,md
