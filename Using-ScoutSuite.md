@@ -7,7 +7,7 @@ Scoutsuite is updated at docker image start-up
 ## Prepare the environment
 ```
 cd /opt/ScoutSuite/                 # Execution path
-source venv/bin/activate            # activate the venv environment
+. scoutsuite.sh                     # activate the venv environment
 ```
 ## AWS
 `./scout.py aws`
