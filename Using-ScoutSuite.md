@@ -19,9 +19,13 @@ cd /opt/ScoutSuite/                 # Execution path
 ./scout.py aws --profile [AWS Profile Name] --access-key-id [AWS_ACCESS_KEY_ID] --secret-access-key [AWS_SECRET_ACCESS_KEY] --session-token [AWS_SESSION_TOKEN]
 ```
 ## Azure
-`./scout.py azure --user-account-browser`
+```
+./scout.py azure --user-account-browser
+```
 ## GCP
-TBD
+```
+./scout.py gcp -u [Google Account Name]
+```
 ## Additional Information
 - [Github Repo](https://github.com/nccgroup/ScoutSuite)
 - [ScoutSuit Wiki](https://github.com/nccgroup/ScoutSuite/wiki)
