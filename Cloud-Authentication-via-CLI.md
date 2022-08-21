@@ -27,6 +27,13 @@ aws configure                             # Update Secret and Key
 aws iam generate-credential-report        # Generates IAM Credential Report
 ```
 ***
+### IAM Roles (Assume a Role against one or more AWS Accounts)
+In the event that a Role vs Policies are required, ensure the following is known:
+1. Role Name
+2. AWS Account IDs
+```
+aws sts assume-role --role-arn "arn:aws:iam::[AWS Account]:role/[IAM Role Name]" --role-session-name AWSCLI-Session
+```
 ## Azure
 ### Modern Authentication Web Portal
 If your client supports Modern Auth and can instigate a browser session this is the ideal approach
