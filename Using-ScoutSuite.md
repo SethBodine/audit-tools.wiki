@@ -10,7 +10,14 @@ cd /opt/ScoutSuite/                 # Execution path
 . scoutsuite.sh                     # activate the venv environment
 ```
 ## AWS
-`./scout.py aws`
+### Profile
+```
+./scout.py aws --profile [AWS Profile Name] 
+```
+### Access Key as args
+```
+./scout.py aws --profile [AWS Profile Name] --access-key-id [AWS_ACCESS_KEY_ID] --secret-access-key [AWS_SECRET_ACCESS_KEY] --session-token [AWS_SESSION_TOKEN]
+```
 ## Azure
 `./scout.py azure --user-account-browser`
 ## GCP
