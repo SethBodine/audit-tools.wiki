@@ -10,6 +10,13 @@ cd /opt/Prowler/                 # Execution path
 . prowler.sh                     # activate the venv environment
 ```
 ## AWS
-`./prowler -M csv,json,html`
+### Profile
+```
+./prowler -M csv,json,html -p [profile] -r [region name - usually ap-southeast-2 for Sydney]
+```
+### Assuming a Role
+```
+./prowler -M csv,json,html -p [profile] -r [region name - usually ap-southeast-2 for Sydney] -A [AWS Account] -R [IAM Role Name]
+```
 ## Additional Information
 - [Github Repo](https://github.com/prowler-cloud/prowler)
