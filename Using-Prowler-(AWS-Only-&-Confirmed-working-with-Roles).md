@@ -1,4 +1,4 @@
-# Prepare the environment
+# Using Prowler
 Python Virtual Environment has been set up - this contains python requirements 
 
 ## Updates
@@ -9,6 +9,8 @@ Prowler is updated at docker image start-up
 cd /opt/Prowler/                 # Execution path
 . prowler.sh                     # activate the venv environment
 ```
+### Leverage Screen
+Use [Screen](https://github.com/SethBodine/docker/wiki/Using-screen) to run multiple prowler sessions
 ## AWS
 ### Profile
 ```
