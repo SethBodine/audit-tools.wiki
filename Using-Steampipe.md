@@ -13,6 +13,10 @@ The following examples will run **ALL** checks and benchmarks - use carefully - 
 cd /opt/steampipe-mod-aws-compliance
 steampipe check all --export csv,html,json,md # CLI Documentation will cover off other file formats
 ```
+#### CIS 1.5 Example (with capturing output to a colour text file)
+```
+unbuffer steampipe check aws_compliance.benchmark.cis_v150 --export csv,html,json,md | tee steampipe.txt
+```
 ### [AWS Insights Mod](https://hub.steampipe.io/mods/turbot/aws_insights)
 ```
 cd /opt/steampipe-mod-aws-insights
@@ -30,6 +34,10 @@ steampipe dashboard --dashboard-listen network
 ```
 cd /opt/steampipe-mod-azure-compliance
 steampipe check all --export csv,html,json,md # CLI Documentation will cover off other file formats
+```
+#### CIS 1.5 Example (with capturing output to a colour text file)
+```
+unbuffer steampipe check azure_compliance.benchmark.cis_v150 --export csv,html,json,md | tee steampipe.txt
 ```
 ### [Azure Insights Mod](https://hub.steampipe.io/mods/turbot/azure_insights)
 ```
@@ -49,7 +57,11 @@ steampipe dashboard --dashboard-listen network
 ### [GCP Compliance Mod](https://hub.steampipe.io/mods/turbot/gcp_compliance)
 ```
 cd /opt/steampipe-mod-gcp-compliance
-steampipe dashboard --dashboard-listen network
+steampipe check all --export csv,html,json,md # CLI Documentation will cover off other file formats
+```
+#### CIS 1.5 Example (with capturing output to a colour text file)
+```
+unbuffer steampipe check gcp_compliance.benchmark.cis_v130 --export csv,html,json,md | tee steampipe.txt
 ```
 [http://localhost:9194](http://localhost:9194)
 ### [GCP Insights Mod](https://hub.steampipe.io/mods/turbot/gcp_insights)
