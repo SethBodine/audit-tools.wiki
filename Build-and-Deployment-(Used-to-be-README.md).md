@@ -3,10 +3,10 @@
 ### [Podman Install](https://podman.io/getting-started/installation) - Alternative to Docker and recommended for MACOS
 MACOS build notes
 ```bash
-xcode-select --install                                 # Required
-brew install podman                                    # brew to the rescue
-podman machine init --now --cpus=4 --memory=4096       # --now --cpus=n and --memory=mbs are all optional
-podman machine start                                   # podman deploys a VM that contains the containers... security through virtualisation??? 
+xcode-select --install                                                                                           # Required
+brew install podman                                                                                              # brew to the rescue
+podman machine init --now --cpus=4 --memory=4096 --timezone $(curl https://ipapi.co/timezone) --disk-size 50G    # all args are optional.
+podman machine start                                                                                             # only use if --now wasn't used - podman deploys a VM that contains the containers... security through virtualisation???
 ```
 > Note: Drive Mapping is not supported so `podman cp` is used to transfer files and folders
 ## Legacy Build (aka via Docker)
@@ -20,12 +20,13 @@ Ensure you review the docker installation - [Docker Desktop](https://docs.docker
 # Environment Prep
 The following commands will clean-up and build this repo from github. Please note some documentation has changed, so before updating things, execute the following clean-up command.
 ```bash
-podman system prune -a -f --filter "label=audit-tools"           # use this to clean-up stale container images
+podman system prune -a -f --filter "label=audit-tools"              # use this to clean-up stale container images
 ```
 # (New) Launch Container from Github [Package](https://github.com/SethBodine/docker/pkgs/container/audit-tools)
 ```bash
-container_id=$(podman run -it -p 9194:9194 --rm --detach --name audit-tools ghcr.io/sethbodine/audit-tools:main /sbin/updatetools)
-podman exec -it --user docker  ${container_id} /bin/bash      # Drop into shell on container
+podman machine ssh sudo date --set $(date +'%Y-%m-%dT%H:%M:%S')     # temporary fix for known issue https://github.com/containers/podman/issues/11541
+container_id=$(podman run -it -p 9194:9194 --tz=$(curl https://ipapi.co/timezone) --rm --detach --name audit-tools ghcr.io/sethbodine/audit-tools:main /sbin/updatetools)
+podman exec -it --user docker  ${container_id} /bin/bash            # Drop into shell on container
 ```
 > Note: if you are using docker, you can mount a local volume by adding ` -v ~/Documents:/output ` into the arguments after ` -p 9194:9194 `
 
@@ -34,7 +35,7 @@ podman exec -it --user docker  ${container_id} /bin/bash      # Drop into shell 
 podman system prune -a -f --filter "label=audit-tools"
 podman build github.com/SethBodine/docker#main -t audit-tools --label audit-tools                            # time to build ~10-15mins
 container_id=$(podman run -it -p 9194:9194 --rm --detach --name audit-tools audit-tools /sbin/updatetools)
-podman exec -it --user docker  ${container_id} /bin/bash      # Drop into shell on container
+podman exec -it --user docker  ${container_id} /bin/bash            # Drop into shell on container
 ```
 # Stop and Clean-up
 >Note: By default the container will exit after 48 hours (See updatetools script)
