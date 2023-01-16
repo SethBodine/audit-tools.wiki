@@ -47,7 +47,7 @@ Everything is deployed under /opt, further reading can be found for tools at the
 * [ScoutSuite](https://github.com/nccgroup/ScoutSuite/) -  an open source multi-cloud security-auditing tool
 * [Steampipe](https://steampipe.io/) - an open source tool for querying cloud APIs in a universal way and reasoning about the data in SQL
 * [awsEnum](https://github.com/bassammaged/awsEnum) - Enumerate AWS cloud resources based on provided credential
-* [Prowler](https://github.com/prowler-cloud/prowler) - Perform AWS security best practices assessments, audits, incident response, continuous monitoring, hardening and forensics readiness
+* [Prowler](https://github.com/prowler-cloud/prowler) - Perform AWS and Azure security best practices assessments, audits, incident response, continuous monitoring, hardening and forensics readiness
 * [cliam](https://github.com/securisec/cliam) - Cloud agnostic IAM permissions enumerator
 ### Other Tools
 - Perl
