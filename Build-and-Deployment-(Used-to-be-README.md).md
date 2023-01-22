@@ -61,9 +61,6 @@ Everything is deployed under /opt, further reading can be found for tools at the
 * [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/) - Azure command-line interface (Azure CLI) is a set of commands used to create and manage Azure resources
 * [AWS CLI](https://aws.amazon.com/cli/) - The AWS Command Line Interface (AWS CLI) is a unified tool to manage your AWS services
 * [GCP CLI](https://cloud.google.com/sdk/gcloud/) - The Google Cloud CLI is a set of tools to create and manage Google Cloud resources
-### Output Location (docker)
-Copy/Paste will mount ~/Documents to /output to move report files outside of the container
-
 ### Output Location [https://docs.podman.io/en/latest/markdown/podman-cp.1.html](podman)
 * Move/copy any files to transfer externally to /output
 ```
