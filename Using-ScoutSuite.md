@@ -20,7 +20,7 @@ cd /opt/ScoutSuite/                 # Execution path
 ```
 ## Azure
 ```
-./scout.py azure --user-account-browser
+./scout.py azure --user-account-browser --tenant [Azure AD Tenant ID]
 ```
 ## GCP
 ```
