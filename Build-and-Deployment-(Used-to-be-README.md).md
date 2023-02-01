@@ -5,7 +5,7 @@ MACOS build notes
 ```bash
 xcode-select --install                                                                                           # Required
 brew install podman                                                                                              # brew to the rescue
-podman machine init --now --cpus=4 --memory=4096 --timezone $(curl https://ipapi.co/timezone) --disk-size 50G    # all args are optional.
+podman machine init --now --cpus=4 --memory=4096 --timezone $(curl https://ipapi.co/timezone) --disk-size 50     # all args are optional.
 podman machine start                                                                                             # only use if --now wasn't used - podman deploys a VM that contains the containers... security through virtualisation???
 ```
 > Note: Drive Mapping is not supported so `podman cp` is used to transfer files and folders
