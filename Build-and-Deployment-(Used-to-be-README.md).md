@@ -26,7 +26,7 @@ podman system prune -a -f --filter "label=audit-tools"              # use this t
 ```bash
 podman machine ssh sudo date --set $(date +'%Y-%m-%dT%H:%M:%S')     # temporary fix for known issue https://github.com/containers/podman/issues/11541
 container_id=$(podman run -it -p 9194:9194 --tz=$(curl https://ipapi.co/timezone) --rm --detach --name audit-tools ghcr.io/sethbodine/audit-tools:main /sbin/updatetools)
-podman exec -it --user docker  ${container_id} /bin/bash            # Drop into shell on container
+podman exec -it --user container ${container_id} /bin/bash            # Drop into shell on container
 ```
 > Note: if you are using docker, you can mount a local volume by adding ` -v ~/Documents:/output ` into the arguments after ` -p 9194:9194 `
 
@@ -35,7 +35,7 @@ podman exec -it --user docker  ${container_id} /bin/bash            # Drop into 
 podman system prune -a -f --filter "label=audit-tools"
 podman build github.com/SethBodine/docker#main -t audit-tools --label audit-tools                            # time to build ~10-15mins
 container_id=$(podman run -it -p 9194:9194 --rm --detach --name audit-tools audit-tools /sbin/updatetools)
-podman exec -it --user docker  ${container_id} /bin/bash            # Drop into shell on container
+podman exec -it --user container ${container_id} /bin/bash            # Drop into shell on container
 ```
 # Stop and Clean-up
 >Note: By default the container will exit after 48 hours (See updatetools script)
@@ -46,9 +46,10 @@ podman stop ${container_id}
 Everything is deployed under /opt, further reading can be found for tools at these lcoations
 * [ScoutSuite](https://github.com/nccgroup/ScoutSuite/) -  an open source multi-cloud security-auditing tool
 * [Steampipe](https://steampipe.io/) - an open source tool for querying cloud APIs in a universal way and reasoning about the data in SQL
-* [awsEnum](https://github.com/bassammaged/awsEnum) - Enumerate AWS cloud resources based on provided credential
-* [Prowler](https://github.com/prowler-cloud/prowler) - Perform AWS and Azure security best practices assessments, audits, incident response, continuous monitoring, hardening and forensics readiness
-* [cliam](https://github.com/securisec/cliam) - Cloud agnostic IAM permissions enumerator
+* [Prowler v2 and v3](https://github.com/prowler-cloud/prowler) - Perform AWS and Azure security best practices assessments, audits, incident response, continuous monitoring, hardening and forensics readiness
+* [Kubeaudit](https://github.com/Shopify/kubeaudit) - Audit Kubernetes clusters against common security controls 
+* [Trufflehog](https://github.com/trufflesecurity/trufflehog) - Find and verify credentials 
+* [testssl.sh](https://github.com/drwetter/testssl.sh) - Testing TLS/SSL encryption anywhere on any port
 ### Other Tools
 - Perl
 - Python3
