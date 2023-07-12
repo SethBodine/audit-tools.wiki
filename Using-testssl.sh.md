@@ -5,9 +5,13 @@ testssl.sh is updated at docker image start-up
 ```
 cd /opt/testssl.sh/                 # Execution path
 ```
-## Local Filesystem
+## HTTPS
 ```
 ./testssl.sh [URL]
+```
+## SMTP
+```
+./testssl.sh --starttls smtp [mailexchanger FQDN]:[port] 
 ```
 
 ## Additional Information
