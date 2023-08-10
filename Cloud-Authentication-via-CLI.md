@@ -45,3 +45,10 @@ If your client does not support, or fails to launch a browser session, you may b
 ```
 az login --use-device-code
 ```
+## GCP
+### Login without GUI (via Browser)
+```
+gcloud auth login --no-launch-browser
+gcloud project list
+gcloud config set project [PROJECT_ID]
+```
