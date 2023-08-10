@@ -49,7 +49,7 @@ export REFRESHTOKEN="0.ARwA6Wg…"
 ```
 6. Export Data
 ```
-AzureHound -r ${REFRESHTOKEN} list --tenant "[Tenant Name].onmicrosoft.com" -o output.json
+azurehound -r ${REFRESHTOKEN} list --tenant "[Tenant Name].onmicrosoft.com" -o output.json
 ```
 ## Additional Information
 - [Github Repo](https://github.com/BloodHoundAD/AzureHound)
