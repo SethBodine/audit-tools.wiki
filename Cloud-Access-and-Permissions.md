@@ -73,9 +73,10 @@ Security Reader
 Global Reader
 ```
 ### Azure Subscriptions
-The following permissions should be assigned, **current limitations as of July 2022** are included below
+The following permissions should be assigned, **current limitations as of August 2023** are included below
 ```
 Reader
+Security Reader
 ```
 ### Built-in Role Limitations
 #### Global Reader
@@ -101,4 +102,8 @@ The [Reader](https://docs.microsoft.com/en-us/azure/role-based-access-control/bu
 - SharePoint Administrator
 ***
 ## Google Cloud
-TBC
+1. Create a new account against the Google Workspace.
+2. Assign Super Admin role to the account.
+3. Ensure that 2FA is configure at the initial login, this may be require a screen share session to scan a QR Code.
+
+_**Note: Ensure that this account is disabled as soon as the review is complete, and as there is a risk of changes being introduced, proceed with caution**_
