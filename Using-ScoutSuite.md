@@ -2,7 +2,7 @@
 Python Virtual Environment has been set up - this contains python requirements 
 
 ## Updates
-Scoutsuite is updated at docker image start-up
+Scoutsuite is updated at container image start-up
 
 ## Prepare the environment
 ```
