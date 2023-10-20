@@ -1,5 +1,5 @@
 ## Updates
-AzureHound is updated at docker image start-up
+AzureHound is built at container image start-up so may take a few minutes before it's available
 
 ## Prepare the environment
 ```
