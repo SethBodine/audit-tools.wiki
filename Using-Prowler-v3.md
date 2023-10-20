@@ -6,8 +6,8 @@ Prowler is updated at container image start-up
 
 ## Prepare the environment 
 ```
-cd /opt/prowler3/                 # Execution path
-. prowler3.sh                     # activate the venv environment
+cd /opt/prowler/                 # Execution path
+. prowler.sh                     # activate the venv environment
 ```
 ## AWS
 ### Profile
