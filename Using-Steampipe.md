@@ -2,7 +2,7 @@
 No prep - steampipe is installed via an install script (it's just easier that way)
 
 ## Updates
-Steampipe, Modules, and Plugins are updated at docker image start-up
+Steampipe, Modules, and Plugins are updated at container image start-up
 
 ## Modules
 All modules can be found in /opt/steampipe-mod-*/. Review the specific documentation for each module for additional information
