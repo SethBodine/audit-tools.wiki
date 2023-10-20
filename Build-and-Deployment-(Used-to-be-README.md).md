@@ -1,46 +1,39 @@
 # Environment Prep
 ## New Build (aka Podman)
 ### [Podman Install](https://podman.io/getting-started/installation) - Alternative to Docker and recommended for MACOS
-MACOS build notes
-```bash
+MACOS install notes
+```sh
 xcode-select --install                                                                                           # Required
 brew install podman                                                                                              # brew to the rescue
-podman machine init --now --cpus=4 --memory=4096 --timezone $(curl https://ipapi.co/timezone) --disk-size 50     # all args are optional.
+```
+> Note: See [Podman Install Documentation](https://podman.io/docs/installation) for other OS information
+```sh
+podman machine init --now --cpus=4 --memory=4096 \
+       --timezone $(curl https://ipapi.co/timezone) --disk-size 50     # all args are optional, but a minimum of 4GB of RAM is recommended (Prowler 3 can crash with less)
 podman machine start                                                                                             # only use if --now wasn't used - podman deploys a VM that contains the containers... security through virtualisation???
 ```
-> Note: Drive Mapping is not supported so `podman cp` is used to transfer files and folders
-## Legacy Build (aka via Docker)
-### Docker Install Engine
-Ensure you review the docker installation - [Docker Desktop](https://docs.docker.com/desktop/install/windows-install/) Licensing has changed recently.
-- [Ubuntu](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
-- [Debian](https://docs.docker.com/engine/install/debian/#install-using-the-repository)
-- [RHEL](https://docs.docker.com/engine/install/rhel/#install-using-the-repository)
-- [Fedora](https://docs.docker.com/engine/install/fedora/#install-using-the-repository)
-> Note: from this point forward, all instructions are interchangeable podman <-> docker unless otherwise specified.
-# Environment Prep
-The following commands will clean-up and build this repo from github. Please note some documentation has changed, so before updating things, execute the following clean-up command.
-```bash
-podman system prune -a -f --filter "label=audit-tools"              # use this to clean-up stale container images
-```
-# (New) Launch Container from Github [Package](https://github.com/SethBodine/docker/pkgs/container/audit-tools)
-```bash
-podman image pull ghcr.io/sethbodine/audit-tools                    # update local image with the latest release
-podman image purge -f                                               # clean-up anything dangling
-container_id=$(podman run -it -p 9194:9194 --rm --detach --name audit-tools ghcr.io/sethbodine/audit-tools /sbin/updatetools)
-podman exec -it --user container ${container_id} /bin/bash          # Drop into shell on container
-```
-# Stop and Clean-up
->Note: By default the container will exit after 48 hours (See updatetools script)
-```bash
+> Note: Drive Mapping is not supported so `podman cp ${container_id}:/[path to files within container] .` is used to transfer files and folders before exiting the container as storage is **NOT** persistant. 
+# Environment prep
+The following command will complete the following
+1. Check for Image updates
+2. Clean-up any detached images
+3. Start the Container
+4. Connect into the container
+5. Stop the container once exited
+> Note: The container does not contain any persistant storage - you stop it, your data will be lost, so remember to copy it out.
+```sh
+podman pull ghcr.io/sethbodine/audit-tools && \
+podman image prune -f && \
+container_id=$(podman run -it -p 9194:9194 --rm --detach --name audit-tools ghcr.io/sethbodine/audit-tools /sbin/updatetools) && \
+podman exec -it --user container ${container_id} /bin/bash && \
 podman stop ${container_id}
 ```
-### Output Location [https://docs.podman.io/en/latest/markdown/podman-cp.1.html](podman)
-* Move/copy any files to transfer externally to /output
+In the event that something fails, stop any running containers and execute the following
+```sh
+podman system prune -a -f --filter "label=audit-tools"              # use this to clean-up stale container images
 ```
-podman cp ${container_id}:/output ~/Documents
+If you want to transfer out everything from /output witin the container to the current folder add the following above the bottom line of the command
+```sh
+podman cp ${container_id}:/output .
 ```
-### Update Tool
-Execute the following command to update the tools in the container, however, at container launch this will execute - and stay running (sleep) to stop the container just closing.
-```bash
-/sbin/updatetools
-```
+More reading can be found [https://docs.podman.io/en/latest/markdown/podman-cp.1.html](here) regarding podman cp
