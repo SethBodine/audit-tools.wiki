@@ -1,5 +1,5 @@
 ## Updates
-testssl.sh is updated at docker image start-up
+testssl.sh is updated at container image start-up
 
 ## Prepare the environment
 ```
