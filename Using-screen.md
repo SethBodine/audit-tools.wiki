@@ -23,14 +23,13 @@ Most commands will begin with `Control+a`
 ## Quick Spin up multiple terminals (great for Prowler)
 ```
 screen         # Start Screen
-Ctrl+A         
+# All commands begin with Ctrl+A
+
 a              # Update Terminal Name
-Ctrl+A         
 c              # Create new Terminal
-Ctrl+A         
-a              # Update Terminal Name
-Ctrl+A         
-p              # Navigate backwards to previous terminal
+p              # Navigate backwards to previous window
+n              # Navigate forward to the next window
+"              # List all Windows, use arrow keys to select and Enter to switch
 ```
 ## Further Tips and Tricks
 * [Nice Tutorial #1](https://www.redhat.com/sysadmin/tips-using-screen/)
