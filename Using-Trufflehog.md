@@ -1,5 +1,5 @@
 ## Updates
-Trufflehog is updated at docker image start-up
+Trufflehog is updated at container image start-up
 
 ## Prepare the environment
 ```
