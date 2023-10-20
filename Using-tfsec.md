@@ -1,5 +1,5 @@
 ## Updates
-tfsec is updated at docker image start-up
+tfsec is updated at container image start-up
 
 ## Prepare the environment
 None required
