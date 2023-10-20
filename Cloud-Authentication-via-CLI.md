@@ -15,9 +15,9 @@ credentials   | Update [default] as required - this may require 3 entries AWS_AC
 The AWS Account needs to be set-up with Access Key and Secret Key, if MFA is configured, it will be configured with a Virtual MFA Device. This ARN can be found in your IAM Account.
 ```
 aws configure                             # May not be required
-aws sts get-session-token --serial-number arn:aws:iam::[accountnumber]:mfa/[username] --token-code code-from-token [6 Digit Code]
+aws sts get-session-token --serial-number arn:aws:iam::<accountnumber>:mfa/<username> --token-code <6 Digit Code>
 aws configure                             # Update Secret and Key
-aws configure set aws_session_token [SESSION_TOKEN_HERE] # Add temporary Session Token
+aws configure set aws_session_token <SESSION_TOKEN_HERE> # Add temporary Session Token
 aws iam generate-credential-report        # Generates IAM Credential Report
 ```
 ### Without MFA
@@ -27,13 +27,21 @@ aws configure                             # Update Secret and Key
 aws iam generate-credential-report        # Generates IAM Credential Report
 ```
 ***
-### IAM Roles (Assume a Role against one or more AWS Accounts)
-In the event that a Role vs Policies are required, ensure the following is known:
-1. Role Name
-2. AWS Account IDs
+### IAM Roles
+Roles can be created as additional profiles in the credentials file
+1. Confirm the AWS Account Number, and the Name of the Role to use
+2. Edit the credentials file and create a new profile as such:
 ```
-aws sts assume-role --role-arn "arn:aws:iam::[AWS Account]:role/[IAM Role Name]" --role-session-name AWSCLI-Session
+[<profile name>]
+    role_arn = arn:aws:iam::<account number>:role/<Role Name>
+    source_profile = default
 ```
+>Note: the above example references the default profile, and can be changed as required, it should reference the Org Profile though.
+3. create an IAM credential report
+```
+aws iam generate-credential-report --profile <newly created profile name>       # Generates IAM Credential Report
+```
+[More information can be found here](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-cli.html)
 ## Azure
 ### Modern Authentication Web Portal
 If your client supports Modern Auth and can instigate a browser session this is the ideal approach
