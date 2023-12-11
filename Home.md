@@ -24,6 +24,7 @@ The following command will complete the following
 5. Stop the container once exited
 > Note: The container does not contain any persistant storage - you stop it, your data will be lost, so remember to copy it out.
 ```sh
+podman rm audit-tools; \
 podman pull ghcr.io/sethbodine/audit-tools && \
 podman image prune -f && \
 container_id=$(podman run -it -p 9194:9194 --rm --detach --name audit-tools ghcr.io/sethbodine/audit-tools /sbin/updatetools) && \
