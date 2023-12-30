@@ -1,33 +1,71 @@
-# Infrastructure as Code (IaC)
-- [TerraformGoat](https://github.com/bridgecrewio/terragoat) ![](https://img.shields.io/github/last-commit/bridgecrewio/terragoat)
-- [TerraGoat - Vulnerable Terraform Infrastructure](https://github.com/selefra/TerraformGoat) ![](https://img.shields.io/github/last-commit/selefra/TerraformGoat)
-- [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) ![](https://img.shields.io/github/last-commit/madhuakula/kubernetes-goat)
-- [Kube-goat](https://github.com/ksoclabs/kube-goat) ![](https://img.shields.io/github/last-commit/ksoclabs/kube-goat)
+# Infrastructure as Code (IaC) 
+
+| URL | Last Commit | Comments|
+| --- | --- | --- |
+| [TerraformGoat](https://github.com/bridgecrewio/terragoat) | ![](https://img.shields.io/github/last-commit/bridgecrewio/terragoat) | |
+| [TerraGoat - Vulnerable Terraform Infrastructure](https://github.com/selefra/TerraformGoat) | ![](https://img.shields.io/github/last-commit/selefra/TerraformGoat) | TerraGoat is Bridgecrew's "Vulnerable by Design" Terraform repository. |
+| [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) | ![](https://img.shields.io/github/last-commit/madhuakula/kubernetes-goat) | |
+| [Kube-goat](https://github.com/ksoclabs/kube-goat) | ![](https://img.shields.io/github/last-commit/ksoclabs/kube-goat) | |
 
 # Open Source Inteligence (OSINT)
-- [Blackbird](https://github.com/p1ngul1n0/blackbird) ![](https://img.shields.io/github/last-commit/p1ngul1n0/blackbird)
-- [ASTERISKS & OBELIX](https://github.com/Quantika14/email-prediction-asterisks) ![](https://img.shields.io/github/last-commit/Quantika14/email-prediction-asterisks)
-- [Terra](https://github.com/xadhrit/terra) ![](https://img.shields.io/github/last-commit/xadhrit/terra)
-- [Profil3r](https://github.com/Greyjedix/Profil3r) ![](https://img.shields.io/github/last-commit/Greyjedix/Profil3r)
-- [Postal - Email OSINT](https://github.com/jakecreps/poastal) ![](https://img.shields.io/github/last-commit/jakecreps/poastal)
+| URL | Last Commit | Comments|
+| --- | --- | --- |
+| [OSINT Framework](https://github.com/lockfale/OSINT-Framework) | ![](https://img.shields.io/github/last-commit/lockfale/OSINT-Framework) | OSINT framework focused on gathering information from free tools or resources. |
+| [Blackbird](https://github.com/p1ngul1n0/blackbird) | ![](https://img.shields.io/github/last-commit/p1ngul1n0/blackbird) |  |
+| [ASTERISKS & OBELIX](https://github.com/Quantika14/email-prediction-asterisks) | ![](https://img.shields.io/github/last-commit/Quantika14/email-prediction-asterisks) |  |
+| [Terra](https://github.com/xadhrit/terra) |  ![](https://img.shields.io/github/last-commit/xadhrit/terra) |  |
+| [Profil3r](https://github.com/Greyjedix/Profil3r) | ![](https://img.shields.io/github/last-commit/Greyjedix/Profil3r) |  |
+| [Postal - Email OSINT](https://github.com/jakecreps/poastal) | ![](https://img.shields.io/github/last-commit/jakecreps/poastal) |  |
+| [TLDHunt](https://github.com/yuyudhn/TLDHunt) | ![](https://img.shields.io/github/last-commit/yuyudhn/TLDHunt) | Domain Availability Checker. |
+| [KnockKnock](https://github.com/optiv/KnockKnock) | ![](https://img.shields.io/github/last-commit/optiv/KnockKnock) | Enumerate valid users within Microsoft Teams and OneDrive with clean output. |
+| [Sirius Scan](https://github.com/SiriusScan/Sirius) | ![](https://img.shields.io/github/last-commit/SiriusScan/Sirius) | The first truly open-source general purpose vulnerability scanner. |
+| [Spoofy](https://github.com/MattKeeley/Spoofy) | ![](https://img.shields.io/github/last-commit/MattKeeley/Spoofy) | Checks if a list of domains can be spoofed based on SPF and DMARC records. |
 
 # M365 Tools
-- [365 Inspect](https://github.com/soteria-security/365Inspect) ![](https://img.shields.io/github/last-commit/soteria-security/365Inspect) - PowerShell x64 Tool
+| URL | Last Commit | Comments|
+| --- | --- | --- |
+| [365 Inspect](https://github.com/soteria-security/365Inspect) | ![](https://img.shields.io/github/last-commit/soteria-security/365Inspect) | PowerShell x64 Tool |
 
 # AD Tools
-- [PingCastle](https://www.pingcastle.com/) - Free for own business use
-
+| URL | Last Commit | Comments|
+| --- | --- | --- |
+| [ADRecon](https://github.com/adrecon/ADRecon) | ![](https://img.shields.io/github/last-commit/adrecon/ADRecon) | Gathers information about the Active Directory. |
+| [ADAudit](https://github.com/azauditor/ADAudit) | ![](https://img.shields.io/github/last-commit/azauditor/ADAudit) | Active Directory Audit Tools for IT Audits. |
+| [ADxRay](https://github.com/ClaudioMerola/ADxRay) | ![](https://img.shields.io/github/last-commit/ClaudioMerola/ADxRay) | Health Check script that generates a full HTML report of the environment's health, security and status based on Microsoft's Best Practices. |
+| [Domain Audit](https://github.com/0xJs/domain_audit) | ![](https://img.shields.io/github/last-commit/0xJs/domain_audit) | Automates a lot of checks from a pentester perspective. |
+| [Testimo](https://github.com/EvotecIT/Testimo) | ![](https://img.shields.io/github/last-commit/EvotecIT/Testimo) | PowerShell module for running health checks for Active Directory against a bunch of different tests. |
+| [adaudit](https://github.com/phillips321/adaudit) | ![](https://img.shields.io/github/last-commit/phillips321/adaudit) | Powershell script to do domain auditing automation. |
+| [PingCastle](https://github.com/vletoux/pingcastle)  | ![](https://img.shields.io/github/last-commit/vletoux/pingcastle) | PingCastle - Get Active Directory Security at 80% in 20% of the time - Free for own business us. |
+| [msLDAPDump](https://github.com/dievus/msLDAPDump) | ![](https://img.shields.io/github/last-commit/dievus/msLDAPDump) | LDAP enumeration tool implemented in Python3. |
 
 # Additional Tools (Not yet introduced into container)
-- [KnowsMore](https://github.com/helviojunior/knowsmore) ![](https://img.shields.io/github/last-commit/helviojunior/knowsmore) - Swiss Army tool for AD
+| URL | Last Commit | Comments|
+| --- | --- | --- |
+| [KnowsMore](https://github.com/helviojunior/knowsmore) | ![](https://img.shields.io/github/last-commit/helviojunior/knowsmore) | Swiss Army tool for AD |
 
 # Incident Response Tools
-- 
+| URL | Last Commit | Comments|
+| --- | --- | --- |
+| [MS ICSpector](https://github.com/microsoft/ics-forensics-tools) | ![](https://img.shields.io/github/last-commit/microsoft/ics-forensics-tools) | Microsoft ICSpector (ICS Forensics Tools framework) is an open-source forensics framework that enables the analysis of Industrial PLC metadata and project files. |
 
 # Information / Cool Tools
-- [Kali Packerage Manager](https://github.com/HalilDeniz/KaliPackergeManager) ![](https://img.shields.io/github/last-commit/HalilDeniz/KaliPackergeManager) - Tool to help manage and upgrade Kali packages and configuration
-- [Github Sheilds](https://github.com/badges/shields)
+| URL | Last Commit | Comments|
+| --- | --- | --- |
+| [Github Sheilds](https://github.com/badges/shields) | ![](https://img.shields.io/github/last-commit/badges/shields) |  |
+| [Kali Packerage Manager](https://github.com/HalilDeniz/KaliPackergeManager) | ![](https://img.shields.io/github/last-commit/HalilDeniz/KaliPackergeManager) | Tool to help manage and upgrade Kali packages and configuration |
+| [SecuSphere](https://github.com/SecurityUniversalOrg/SecuSphere) | ![](https://img.shields.io/github/last-commit/SecurityUniversalOrg/SecuSphere) |  Efficient DevSecOps PLatform. |
+| [PAtchaPalooza](https://github.com/xaitax/PatchaPalooza) | ![](https://img.shields.io/github/last-commit/xaitax/PatchaPalooza) | Insightful analysis of Microsoft's monthly security updates. |
+| [s3enum](https://github.com/koenrh/s3enum) | ![](https://img.shields.io/github/last-commit/koenrh/s3enum) | Fast and stealthy Amazon S3 bucket enumeration tool for pentesters. |
+| [Goblob](https://github.com/Macmod/goblob) | ![](https://img.shields.io/github/last-commit/Macmod/goblob) | fast enumeration tool for publicly exposed Azure Storage blobs. |
+| [PassBreaker](https://github.com/HalilDeniz/PassBreaker) | ![](https://img.shields.io/github/last-commit/HalilDeniz/PassBreaker) | A command-line password cracking tool. |
+| [Ethical Insight](https://github.com/AlchemiistCreative/EthicalInsight) | ![](https://img.shields.io/github/last-commit/AlchemiistCreative/EthicalInsight) |  Centralized Active Directory Auditing Tool. |
 
-# For the teams of red
-- [Nuclei + Paramspider = NucleiFuzzer](https://github.com/0xKayala/NucleiFuzzer) ![](https://img.shields.io/github/last-commit/0xKayala/NucleiFuzzer) - Tool for detecting XSS, SQLi, SSRF, Open-Redirect, etc.. Vulnerabilities in Web Apps
-- [Unprotect Project](https://unprotect.it/) - Evasion Techniques
+# For the teams of red / blue/ purple
+| URL | Last Commit | Comments|
+| --- | --- | --- |
+| [Nuclei + Paramspider = NucleiFuzzer](https://github.com/0xKayala/NucleiFuzzer) | ![](https://img.shields.io/github/last-commit/0xKayala/NucleiFuzzer) - Tool for detecting XSS, SQLi, SSRF, Open-Redirect, etc.. Vulnerabilities in Web Apps
+| [Unprotect Project](https://unprotect.it/) |  | Evasion Technique Search Engine. |
+| [PS Script Analyzer](https://github.com/Sh1n0g1/z9) | ![](https://img.shields.io/github/last-commit/Sh1n0g1/z9) | |
+| [Active Directory Exploitation Cheat Sheet](https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) | ![](https://img.shields.io/github/last-commit/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) | A cheat sheet that contains common enumeration and attack methods for Windows Active Directory. |
+| [Smartbrute](https://github.com/ShutdownRepo/smartbrute) | ![](https://img.shields.io/github/last-commit/ShutdownRepo/smartbrute) | Password spraying and bruteforcing tool for Active Directory Domain Services. |
+| [BlueHound](https://github.com/zeronetworks/BlueHound) | ![](https://img.shields.io/github/last-commit/zeronetworks/BlueHound) | BlueHound - pinpoint the security issues that actually matter. |
