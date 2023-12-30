@@ -65,7 +65,7 @@
 # For the teams of red / blue/ purple
 | URL | Last Commit | Comments|
 | --- | --- | --- |
-| [Nuclei + Paramspider = NucleiFuzzer](https://github.com/0xKayala/NucleiFuzzer) | ![](https://img.shields.io/github/last-commit/0xKayala/NucleiFuzzer) - Tool for detecting XSS, SQLi, SSRF, Open-Redirect, etc.. Vulnerabilities in Web Apps
+| [Nuclei + Paramspider = NucleiFuzzer](https://github.com/0xKayala/NucleiFuzzer) | ![](https://img.shields.io/github/last-commit/0xKayala/NucleiFuzzer) | Tool for detecting XSS, SQLi, SSRF, Open-Redirect, etc.. Vulnerabilities in Web Apps |
 | [Unprotect Project](https://unprotect.it/) |  | Evasion Technique Search Engine. |
 | [PS Script Analyzer](https://github.com/Sh1n0g1/z9) | ![](https://img.shields.io/github/last-commit/Sh1n0g1/z9) | |
 | [Active Directory Exploitation Cheat Sheet](https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) | ![](https://img.shields.io/github/last-commit/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) | A cheat sheet that contains common enumeration and attack methods for Windows Active Directory. |
