@@ -11,11 +11,11 @@
 | URL | Last Commit | Comments|
 | --- | --- | --- |
 | [OSINT Framework](https://github.com/lockfale/OSINT-Framework) | ![](https://img.shields.io/github/last-commit/lockfale/OSINT-Framework) | OSINT framework focused on gathering information from free tools or resources. |
-| [Blackbird](https://github.com/p1ngul1n0/blackbird) | ![](https://img.shields.io/github/last-commit/p1ngul1n0/blackbird) |  |
-| [ASTERISKS & OBELIX](https://github.com/Quantika14/email-prediction-asterisks) | ![](https://img.shields.io/github/last-commit/Quantika14/email-prediction-asterisks) |  |
-| [Terra](https://github.com/xadhrit/terra) |  ![](https://img.shields.io/github/last-commit/xadhrit/terra) |  |
-| [Profil3r](https://github.com/Greyjedix/Profil3r) | ![](https://img.shields.io/github/last-commit/Greyjedix/Profil3r) |  |
-| [Postal - Email OSINT](https://github.com/jakecreps/poastal) | ![](https://img.shields.io/github/last-commit/jakecreps/poastal) |  |
+| [Blackbird](https://github.com/p1ngul1n0/blackbird) | ![](https://img.shields.io/github/last-commit/p1ngul1n0/blackbird) | An OSINT tool to search for accounts by username in social networks. |
+| [ASTERISKS & OBELIX](https://github.com/Quantika14/email-prediction-asterisks) | ![](https://img.shields.io/github/last-commit/Quantika14/email-prediction-asterisks) | Identify the emails hidden behind asterisks. |
+| [Terra](https://github.com/xadhrit/terra) |  ![](https://img.shields.io/github/last-commit/xadhrit/terra) |  OSINT Tool on Twitter and Instagram. |
+| [Profil3r](https://github.com/Greyjedix/Profil3r) | ![](https://img.shields.io/github/last-commit/Greyjedix/Profil3r) | OSINT tool that allows you to find a person's accounts and emails + breached emails. |
+| [Postal - Email OSINT](https://github.com/jakecreps/poastal) | ![](https://img.shields.io/github/last-commit/jakecreps/poastal) |  Poastal - the Email OSINT tool  |
 | [TLDHunt](https://github.com/yuyudhn/TLDHunt) | ![](https://img.shields.io/github/last-commit/yuyudhn/TLDHunt) | Domain Availability Checker. |
 | [KnockKnock](https://github.com/optiv/KnockKnock) | ![](https://img.shields.io/github/last-commit/optiv/KnockKnock) | Enumerate valid users within Microsoft Teams and OneDrive with clean output. |
 | [Sirius Scan](https://github.com/SiriusScan/Sirius) | ![](https://img.shields.io/github/last-commit/SiriusScan/Sirius) | The first truly open-source general purpose vulnerability scanner. |
