@@ -2,10 +2,10 @@
 
 | URL | Last Commit | Comments|
 | --- | --- | --- |
-| [TerraformGoat](https://github.com/bridgecrewio/terragoat) | ![](https://img.shields.io/github/last-commit/bridgecrewio/terragoat) | |
+| [TerraformGoat](https://github.com/bridgecrewio/terragoat) | ![](https://img.shields.io/github/last-commit/bridgecrewio/terragoat) | TerraformGoat is HXSecurity research lab's "Vulnerable by Design" multi cloud deployment tool. |
 | [TerraGoat - Vulnerable Terraform Infrastructure](https://github.com/selefra/TerraformGoat) | ![](https://img.shields.io/github/last-commit/selefra/TerraformGoat) | TerraGoat is Bridgecrew's "Vulnerable by Design" Terraform repository. |
-| [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) | ![](https://img.shields.io/github/last-commit/madhuakula/kubernetes-goat) | |
-| [Kube-goat](https://github.com/ksoclabs/kube-goat) | ![](https://img.shields.io/github/last-commit/ksoclabs/kube-goat) | |
+| [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) | ![](https://img.shields.io/github/last-commit/madhuakula/kubernetes-goat) | Kubernetes Goat is a "Vulnerable by Design" cluster environment to learn and practice Kubernetes security using an interactive hands-on playground. |
+| [Kube-goat](https://github.com/ksoclabs/kube-goat) | ![](https://img.shields.io/github/last-commit/ksoclabs/kube-goat) | A deliberately vulnerable Kubernetes cluster. |
 
 # Open Source Inteligence (OSINT)
 | URL | Last Commit | Comments|
@@ -25,7 +25,7 @@
 # M365 Tools
 | URL | Last Commit | Comments|
 | --- | --- | --- |
-| [365 Inspect](https://github.com/soteria-security/365Inspect) | ![](https://img.shields.io/github/last-commit/soteria-security/365Inspect) | PowerShell x64 Tool |
+| [365 Inspect](https://github.com/soteria-security/365Inspect) | ![](https://img.shields.io/github/last-commit/soteria-security/365Inspect) | A PowerShell script that automates the security assessment of Microsoft Office 365 environments. |
 
 # AD Tools
 | URL | Last Commit | Comments|
@@ -52,10 +52,10 @@
 # Information / Cool Tools
 | URL | Last Commit | Comments|
 | --- | --- | --- |
-| [Github Sheilds](https://github.com/badges/shields) | ![](https://img.shields.io/github/last-commit/badges/shields) |  |
+| [Github Sheilds](https://github.com/badges/shields) | ![](https://img.shields.io/github/last-commit/badges/shields) | Concise, consistent, and legible badges in SVG and raster format. |
 | [Kali Packerage Manager](https://github.com/HalilDeniz/KaliPackergeManager) | ![](https://img.shields.io/github/last-commit/HalilDeniz/KaliPackergeManager) | Tool to help manage and upgrade Kali packages and configuration |
 | [SecuSphere](https://github.com/SecurityUniversalOrg/SecuSphere) | ![](https://img.shields.io/github/last-commit/SecurityUniversalOrg/SecuSphere) |  Efficient DevSecOps PLatform. |
-| [PAtchaPalooza](https://github.com/xaitax/PatchaPalooza) | ![](https://img.shields.io/github/last-commit/xaitax/PatchaPalooza) | Insightful analysis of Microsoft's monthly security updates. |
+| [PatchaPalooza](https://github.com/xaitax/PatchaPalooza) | ![](https://img.shields.io/github/last-commit/xaitax/PatchaPalooza) | Insightful analysis of Microsoft's monthly security updates. |
 | [s3enum](https://github.com/koenrh/s3enum) | ![](https://img.shields.io/github/last-commit/koenrh/s3enum) | Fast and stealthy Amazon S3 bucket enumeration tool for pentesters. |
 | [Goblob](https://github.com/Macmod/goblob) | ![](https://img.shields.io/github/last-commit/Macmod/goblob) | fast enumeration tool for publicly exposed Azure Storage blobs. |
 | [PassBreaker](https://github.com/HalilDeniz/PassBreaker) | ![](https://img.shields.io/github/last-commit/HalilDeniz/PassBreaker) | A command-line password cracking tool. |
@@ -67,7 +67,7 @@
 | --- | --- | --- |
 | [Nuclei + Paramspider = NucleiFuzzer](https://github.com/0xKayala/NucleiFuzzer) | ![](https://img.shields.io/github/last-commit/0xKayala/NucleiFuzzer) | Tool for detecting XSS, SQLi, SSRF, Open-Redirect, etc.. Vulnerabilities in Web Apps |
 | [Unprotect Project](https://unprotect.it/) |  | Evasion Technique Search Engine. |
-| [PS Script Analyzer](https://github.com/Sh1n0g1/z9) | ![](https://img.shields.io/github/last-commit/Sh1n0g1/z9) | |
+| [PS Script Analyzer](https://github.com/Sh1n0g1/z9) | ![](https://img.shields.io/github/last-commit/Sh1n0g1/z9) | z9 PowerShell Log Analyzer. |
 | [Active Directory Exploitation Cheat Sheet](https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) | ![](https://img.shields.io/github/last-commit/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) | A cheat sheet that contains common enumeration and attack methods for Windows Active Directory. |
 | [Smartbrute](https://github.com/ShutdownRepo/smartbrute) | ![](https://img.shields.io/github/last-commit/ShutdownRepo/smartbrute) | Password spraying and bruteforcing tool for Active Directory Domain Services. |
 | [BlueHound](https://github.com/zeronetworks/BlueHound) | ![](https://img.shields.io/github/last-commit/zeronetworks/BlueHound) | BlueHound - pinpoint the security issues that actually matter. |
