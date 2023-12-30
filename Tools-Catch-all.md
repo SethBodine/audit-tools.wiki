@@ -20,6 +20,7 @@
 | [KnockKnock](https://github.com/optiv/KnockKnock) | ![](https://img.shields.io/github/last-commit/optiv/KnockKnock) | Enumerate valid users within Microsoft Teams and OneDrive with clean output. |
 | [Sirius Scan](https://github.com/SiriusScan/Sirius) | ![](https://img.shields.io/github/last-commit/SiriusScan/Sirius) | The first truly open-source general purpose vulnerability scanner. |
 | [Spoofy](https://github.com/MattKeeley/Spoofy) | ![](https://img.shields.io/github/last-commit/MattKeeley/Spoofy) | Checks if a list of domains can be spoofed based on SPF and DMARC records. |
+| [EmploLeaks](https://github.com/infobyte/emploleaks) | ![](https://img.shields.io/github/last-commit/infobyte/emploleaks) | An OSINT tool that helps detect members of a company with leaked credentials  |
 
 # M365 Tools
 | URL | Last Commit | Comments|
@@ -59,6 +60,7 @@
 | [Goblob](https://github.com/Macmod/goblob) | ![](https://img.shields.io/github/last-commit/Macmod/goblob) | fast enumeration tool for publicly exposed Azure Storage blobs. |
 | [PassBreaker](https://github.com/HalilDeniz/PassBreaker) | ![](https://img.shields.io/github/last-commit/HalilDeniz/PassBreaker) | A command-line password cracking tool. |
 | [Ethical Insight](https://github.com/AlchemiistCreative/EthicalInsight) | ![](https://img.shields.io/github/last-commit/AlchemiistCreative/EthicalInsight) |  Centralized Active Directory Auditing Tool. |
+| [cheat.sh](https://github.com/chubin/cheat.sh) | ![](https://img.shields.io/github/last-commit/chubin/cheat.sh) | Unified access to the best community driven cheat sheets repositories of the world. |
 
 # For the teams of red / blue/ purple
 | URL | Last Commit | Comments|
