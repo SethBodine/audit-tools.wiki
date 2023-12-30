@@ -61,6 +61,7 @@
 | [PassBreaker](https://github.com/HalilDeniz/PassBreaker) | ![](https://img.shields.io/github/last-commit/HalilDeniz/PassBreaker) | A command-line password cracking tool. |
 | [Ethical Insight](https://github.com/AlchemiistCreative/EthicalInsight) | ![](https://img.shields.io/github/last-commit/AlchemiistCreative/EthicalInsight) |  Centralized Active Directory Auditing Tool. |
 | [cheat.sh](https://github.com/chubin/cheat.sh) | ![](https://img.shields.io/github/last-commit/chubin/cheat.sh) | Unified access to the best community driven cheat sheets repositories of the world. |
+| [HardeningKitty](https://github.com/scipag/HardeningKitty) | ![](https://img.shields.io/github/last-commit/scipag/HardeningKitty) | Checks and hardens your Windows configuration. |
 
 # For the teams of red / blue/ purple
 | URL | Last Commit | Comments|
