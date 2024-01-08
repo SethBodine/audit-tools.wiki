@@ -26,6 +26,7 @@
 | URL | Last Commit | Comments|
 | --- | --- | --- |
 | [365 Inspect](https://github.com/soteria-security/365Inspect) | ![](https://img.shields.io/github/last-commit/soteria-security/365Inspect) | A PowerShell script that automates the security assessment of Microsoft Office 365 environments. |
+| [ScubaGear](https://github.com/cisagov/ScubaGear) | ![](https://img.shields.io/github/last-commit/cisagov/ScubaGear) | Automation to assess the state of your M365 tenant against CISA's baselines. (untested) |
 
 # AD Tools
 | URL | Last Commit | Comments|
