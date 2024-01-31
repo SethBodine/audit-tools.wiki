@@ -144,6 +144,12 @@ cd /opt/steampipe-mod-digitalocean-insights
 steampipe dashboard
 ```
 [http://localhost:9194](http://localhost:9194)
+## [Snowflake](https://hub.steampipe.io/plugins/turbot/snowflake)
+### [Snowflake Compliance](https://hub.steampipe.io/mods/turbot/snowflake_compliance)
+```
+cd steampipe-mod-snowflake-compliance
+unbuffer steampipe check all --export csv,html,json,md | tee steampipe.txt
+```
 ## Report Files
 Report files will be generated in the current folder, move these to /output/ to find them on the local machines mapped volume location (by default this is ~/Documents)
 ## Additional Information
@@ -161,3 +167,4 @@ It is recommended you read through the different controls and benchmarks before 
 - [Kubernetes Compliance](https://github.com/turbot/steampipe-mod-kubernetes-compliance)
 - [Kubernetes Insights](https://github.com/turbot/steampipe-mod-kubernetes-insights)
 - [Domain and Web Server Insights](https://github.com/turbot/steampipe-mod-net-insights)
+- [Snowflake Compliance](https://github.com/turbot/steampipe-mod-snowflake-compliance)
