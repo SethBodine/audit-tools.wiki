@@ -21,6 +21,7 @@
 | [Sirius Scan](https://github.com/SiriusScan/Sirius) | ![](https://img.shields.io/github/last-commit/SiriusScan/Sirius) | The first truly open-source general purpose vulnerability scanner. |
 | [Spoofy](https://github.com/MattKeeley/Spoofy) | ![](https://img.shields.io/github/last-commit/MattKeeley/Spoofy) | Checks if a list of domains can be spoofed based on SPF and DMARC records. |
 | [EmploLeaks](https://github.com/infobyte/emploleaks) | ![](https://img.shields.io/github/last-commit/infobyte/emploleaks) | An OSINT tool that helps detect members of a company with leaked credentials  |
+| [web-check](https://github.com/Lissy93/web-check) | ![](https://img.shields.io/github/last-commit/Lissy93/web-check) | All-in-one OSINT tool for analysing any website [Tool Demo](https://web-check.xyz/) |
 
 # M365 Tools
 | URL | Last Commit | Comments|
