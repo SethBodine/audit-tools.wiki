@@ -59,8 +59,28 @@ _Optionally_ Create and assign the [Custom Policy](https://docs.aws.amazon.com/I
     ]
 }
 ```
-3. Create IAM identity and assign to Policy Group `IAM-Audit-Group`
-4. Enable MFA (Either managed during a session with an Admin, or directly if the optional Policy is granted).
+3. Create IAM identity and assign to Policy Group `IAM-Audit-Group` 
+4. create an Access Key for the account for use in the CLI
+_Optionally_ Create and assign the [Custom Policy](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#access-keys_required-permissions) named `IAM-Audit-ManageOwnAccessKeys` to allow a user to self manage Access Keys
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "CreateOwnAccessKeys",
+            "Effect": "Allow",
+            "Action": [
+                "iam:CreateAccessKey",
+                "iam:GetUser",
+                "iam:ListAccessKeys",
+                "iam:TagUser"
+            ],
+            "Resource": "arn:aws:iam::*:user/${aws:username}"
+        }
+    ]
+}
+```
+5. Enable MFA (Either managed during a session with an Admin, or directly if the optional Policy is granted).
 ***
 ## Azure
 ### Identity
