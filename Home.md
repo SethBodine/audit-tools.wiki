@@ -15,7 +15,11 @@ podman machine start    # only use if --now wasn't used, can be used to start th
 ```
 > Note: Drive Mapping is not supported so `podman cp ${container_id}:/[path to files within container] .` is used to transfer files and folders before exiting the container as storage is **NOT** persistant. 
 
-# Setup and run
+# Setup and run (fast)
+```
+curl -s https://raw.githubusercontent.com/SethBodine/audit-tools/main/pm-init.sh | /bin/bash
+```
+# Setup and run (manual)
 The following command will complete the following
 1. Check for Image updates
 2. Clean-up any detached images
