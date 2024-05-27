@@ -1,3 +1,5 @@
+# WARNING: SteamPipe Mods are being replaced by [PowerPipe](https://github.com/SethBodine/audit-tools/wiki/Using-Powerpipe)
+
 # Prepare the environment
 No prep - steampipe is installed via an install script (it's just easier that way)
 
