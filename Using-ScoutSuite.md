@@ -20,7 +20,7 @@ cd /opt/ScoutSuite/                 # Execution path
 ```
 ## Azure
 ### Leverage pre-existing auth against all subscriptions
-This aproach works best if admin approval for auth is required, it will bypass any access issues and complete the report (with erros)
+This aproach works best if admin approval for auth is required, it will bypass any access issues and complete the report (with errors)
 ```
 ./scout.py azure -c --all-subscriptions
 ```
