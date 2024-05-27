@@ -22,6 +22,8 @@ The following examples will run **ALL** checks and benchmarks - use carefully - 
 
 ```
 cd /opt/Powerpipe
+steampipe server
+powerpipe server
 ```
 
 ## [AWS Compliance Mod](https://hub.powerpipe.io/mods/turbot/aws_compliance)
