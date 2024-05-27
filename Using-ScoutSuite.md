@@ -19,8 +19,14 @@ cd /opt/ScoutSuite/                 # Execution path
 ./scout.py aws --profile [AWS Profile Name] --access-key-id [AWS_ACCESS_KEY_ID] --secret-access-key [AWS_SECRET_ACCESS_KEY] --session-token [AWS_SESSION_TOKEN]
 ```
 ## Azure
+### Leverage pre-existing auth against all subscriptions
+This aproach works best if admin approval for auth is required, it will bypass any access issues and complete the report (with erros)
 ```
-./scout.py azure --user-account-browser --tenant [Azure AD Tenant ID]
+./scout.py azure -c --all-subscriptions
+```
+### Authenticate at run-time
+```
+./scout.py azure --user-account-browser --tenant [Azure AD Tenant ID] 
 ```
 ## GCP
 ```
