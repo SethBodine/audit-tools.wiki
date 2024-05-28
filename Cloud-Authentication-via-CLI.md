@@ -57,6 +57,6 @@ az login --use-device-code
 ### Login without GUI (via Browser)
 ```
 gcloud auth login --no-launch-browser
-gcloud project list
+gcloud projects list
 gcloud config set project [PROJECT_ID]
 ```
