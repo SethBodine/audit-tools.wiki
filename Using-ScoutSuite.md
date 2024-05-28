@@ -30,7 +30,7 @@ This aproach works best if admin approval for auth is required, it will bypass a
 ```
 ## GCP
 ```
-./scout.py gcp -u [Google Account Name]
+./scout.py gcp -u
 ```
 ## Additional Information
 - [Github Repo](https://github.com/nccgroup/ScoutSuite)
