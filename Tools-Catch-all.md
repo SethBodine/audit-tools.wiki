@@ -22,6 +22,8 @@
 | [Spoofy](https://github.com/MattKeeley/Spoofy) | ![](https://img.shields.io/github/last-commit/MattKeeley/Spoofy) | Checks if a list of domains can be spoofed based on SPF and DMARC records. |
 | [EmploLeaks](https://github.com/infobyte/emploleaks) | ![](https://img.shields.io/github/last-commit/infobyte/emploleaks) | An OSINT tool that helps detect members of a company with leaked credentials  |
 | [web-check](https://github.com/Lissy93/web-check) | ![](https://img.shields.io/github/last-commit/Lissy93/web-check) | All-in-one OSINT tool for analysing any website [Tool Demo](https://web-check.xyz/) |
+| [CloakQuest3r ](https://github.com/spyboy-productions/CloakQuest3r) | ![](https://img.shields.io/github/last-commit/spyboy-productions/CloakQuest3r) | Uncover the true IP address of websites safeguarded by Cloudflare & Others |
+| [WAF Bypass Tool](https://github.com/nemesida-waf/waf-bypass) | ![](https://img.shields.io/github/last-commit/nemesida-waf/waf-bypass) | Check your WAF before an attacker does |
 
 # M365 Tools
 | URL | Last Commit | Comments|
@@ -64,6 +66,8 @@
 | [Ethical Insight](https://github.com/AlchemiistCreative/EthicalInsight) | ![](https://img.shields.io/github/last-commit/AlchemiistCreative/EthicalInsight) |  Centralized Active Directory Auditing Tool. |
 | [cheat.sh](https://github.com/chubin/cheat.sh) | ![](https://img.shields.io/github/last-commit/chubin/cheat.sh) | Unified access to the best community driven cheat sheets repositories of the world. |
 | [HardeningKitty](https://github.com/scipag/HardeningKitty) | ![](https://img.shields.io/github/last-commit/scipag/HardeningKitty) | Checks and hardens your Windows configuration. |
+| [BucketLoot](https://github.com/redhuntlabs/BucketLoot) | ![](https://img.shields.io/github/last-commit/redhuntlabs/BucketLoot) | BucketLoot is an automated S3-compatible bucket inspector that can help users extract assets, flag secret exposures and even search for custom keywords as well as Regular Expressions from publicly-exposed storage buckets by scanning files that store data in plain-text. | 
+| [CloudSploit](https://github.com/aquasecurity/cloudsploit) | ![](https://img.shields.io/github/last-commit/aquasecurity/cloudsploit) | Cloud Security Posture Management (CSPM) |
 
 # For the teams of red / blue/ purple
 | URL | Last Commit | Comments|
@@ -74,3 +78,4 @@
 | [Active Directory Exploitation Cheat Sheet](https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) | ![](https://img.shields.io/github/last-commit/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) | A cheat sheet that contains common enumeration and attack methods for Windows Active Directory. |
 | [Smartbrute](https://github.com/ShutdownRepo/smartbrute) | ![](https://img.shields.io/github/last-commit/ShutdownRepo/smartbrute) | Password spraying and bruteforcing tool for Active Directory Domain Services. |
 | [BlueHound](https://github.com/zeronetworks/BlueHound) | ![](https://img.shields.io/github/last-commit/zeronetworks/BlueHound) | BlueHound - pinpoint the security issues that actually matter. |
+| [CLZero](https://github.com/Moopinger/CLZero) | ![](https://img.shields.io/github/last-commit/Moopinger/CLZero) | A project for fuzzing HTTP/1.1 CL.0 Request Smuggling Attack Vectors | 
