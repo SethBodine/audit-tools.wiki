@@ -13,7 +13,8 @@ cd /opt/semgrep/                  # Execution path
 
 ## Run Semgrep
 ```
-for ruleset in $(find custom-rules/ -maxdepth 2 -mindepth 2  -type d -not -path '*/.*'); do unbuffer semgrep scan -f ${ruleset} [code path] | tee semgrep-$(echo ${ruleset} | sed 's/\///g').txt;done
+code_fol=[path to scan]
+for ruleset in $(find custom-rules/ -maxdepth 2 -mindepth 2  -type d -not -path '*/.*'); do unbuffer semgrep scan -f ${ruleset} --metrics=off ${code_fol}| tee semgrep-$(echo ${ruleset} | sed 's/\//-/g').txt;done
 ```
 > Note: Semgrep can run custom rules, but may run out of ram before it completes - breaking the work into smaller chunks is messy, but works.
 
