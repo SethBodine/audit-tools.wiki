@@ -2,7 +2,7 @@
 Python Virtual Environment has been set up - this contains python requirements 
 
 ## Updates
-Prowler is updated when executing `. prowler.sh` venv 
+Prowler is updated when executing `. prowler4.sh` venv 
 
 ## Prepare the environment 
 ```
@@ -28,6 +28,13 @@ prowler kubernetes -M csv json-asff json-ocsf
 ```
 # Present Data
 1. Move appropriate output folder into /opt/prowler4 folder
+```
+# From Host
+podman cp [folder] audit-tools:/opt/prowler4/
+# In Container
+cd /opt/prowler4
+mv [folder] output
+```
 2. Execute `HOST=0.0.0.0 prowler dashboard`
 3. Navigate to [http://localhost:11666](http://localhost:11666) and browse data
 
