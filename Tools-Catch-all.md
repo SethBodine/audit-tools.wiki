@@ -24,6 +24,7 @@
 | [web-check](https://github.com/Lissy93/web-check) | ![](https://img.shields.io/github/last-commit/Lissy93/web-check) | All-in-one OSINT tool for analysing any website [Tool Demo](https://web-check.xyz/) |
 | [CloakQuest3r ](https://github.com/spyboy-productions/CloakQuest3r) | ![](https://img.shields.io/github/last-commit/spyboy-productions/CloakQuest3r) | Uncover the true IP address of websites safeguarded by Cloudflare & Others |
 | [WAF Bypass Tool](https://github.com/nemesida-waf/waf-bypass) | ![](https://img.shields.io/github/last-commit/nemesida-waf/waf-bypass) | Check your WAF before an attacker does |
+| [PIP-INTEL](https://github.com/emrekybs/Pip-Intel) | ![](https://img.shields.io/github/last-commit/emrekybs/Pip-Intel) | PIP-INTEL is an OSINT (Open Source Intelligence) tool designed using various open-source tools and pip packages. |
 
 # M365 Tools
 | URL | Last Commit | Comments|
