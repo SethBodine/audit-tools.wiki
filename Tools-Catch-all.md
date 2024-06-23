@@ -68,6 +68,9 @@
 | [HardeningKitty](https://github.com/scipag/HardeningKitty) | ![](https://img.shields.io/github/last-commit/scipag/HardeningKitty) | Checks and hardens your Windows configuration. |
 | [BucketLoot](https://github.com/redhuntlabs/BucketLoot) | ![](https://img.shields.io/github/last-commit/redhuntlabs/BucketLoot) | BucketLoot is an automated S3-compatible bucket inspector that can help users extract assets, flag secret exposures and even search for custom keywords as well as Regular Expressions from publicly-exposed storage buckets by scanning files that store data in plain-text. | 
 | [CloudSploit](https://github.com/aquasecurity/cloudsploit) | ![](https://img.shields.io/github/last-commit/aquasecurity/cloudsploit) | Cloud Security Posture Management (CSPM) |
+| [Galah](https://github.com/0x4D31/galah) | ![](https://img.shields.io/github/last-commit/0x4D31/galah) | Galah: An LLM-powered web honeypot. Wasting attackers' time with faker-than-ever HTTP responses! |
+| [C2 Tracker](https://github.com/montysecurity/C2-Tracker) | ![](https://img.shields.io/github/last-commit/montysecurity/C2-Tracker) | Live Feed of C2 servers, tools, and botnets |
+| [T-Pot](https://github.com/telekom-security/tpotce) | ![](https://img.shields.io/github/last-commit/telekom-security/tpotce) | 🍯 T-Pot - The All In One Multi Honeypot Platform 🐝 | 
 
 # For the teams of red / blue/ purple
 | URL | Last Commit | Comments|
@@ -79,3 +82,4 @@
 | [Smartbrute](https://github.com/ShutdownRepo/smartbrute) | ![](https://img.shields.io/github/last-commit/ShutdownRepo/smartbrute) | Password spraying and bruteforcing tool for Active Directory Domain Services. |
 | [BlueHound](https://github.com/zeronetworks/BlueHound) | ![](https://img.shields.io/github/last-commit/zeronetworks/BlueHound) | BlueHound - pinpoint the security issues that actually matter. |
 | [CLZero](https://github.com/Moopinger/CLZero) | ![](https://img.shields.io/github/last-commit/Moopinger/CLZero) | A project for fuzzing HTTP/1.1 CL.0 Request Smuggling Attack Vectors | 
+| [cve-maker](https://github.com/msd0pe-1/cve-maker) | ![](https://img.shields.io/github/last-commit/msd0pe-1/cve-maker) | Tool to find CVEs and Exploits. |
