@@ -18,7 +18,7 @@ podman machine start    # only use if --now wasn't used, can be used to start th
 # Setup and run (fast)
 ```
 tmp_fol=$(mktemp -d)
-wget https://t.ly/a-t -O ${tmp_fol}/pm-init.sh
+wget https://raw.githubusercontent.com/SethBodine/audit-tools/main/pm-init.sh -O ${tmp_fol}/pm-init.sh
 bash ${tmp_fol}/pm-init.sh
 ```
 # Setup and run (manual)
