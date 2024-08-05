@@ -25,7 +25,7 @@ powerpipe benchmark list | grep cis
 ## Run Benchmark and save to PPS file (consumable by PowerPipe)
 >Note: Authentication is not handled by PowerPipe, authentication and subscription/account/project MUST be defined ahead of execution.
 ```
-powerpipe benchmark run aws_compliance.benchmark.cis_v300 --output pps [filename].pps
+powerpipe benchmark run aws_compliance.benchmark.cis_v300 --output pps >[filename].pps
 ```
 ## Report Files
 Report files will be generated in the current folder, move these to /output/ and then out of the container
