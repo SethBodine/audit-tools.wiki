@@ -86,14 +86,14 @@ _Optionally_ Create and assign the [Custom Policy](https://docs.aws.amazon.com/I
 ### Identity
 The Default (or original tenant is an \[tenantname\].onmicrosoft.com suffixed) domain. 
 Requesting an account against this domain, e.g. _john.doe@abcdorg.onmicrosoft.com_ limits the use of this account, and ensures that it is less likely to be confused with a valid User within the customers domain.
-### Azure AD (M365)
-The following permissions should be assigned, **current limitations as of July 2022** are included below
+### Entra ID (M365)
+The following permissions should be assigned, **current limitations as of August 2024** are included below
 ```
 Security Reader
 Global Reader
 ```
 ### Azure Subscriptions
-The following permissions should be assigned, **current limitations as of July 2024** are included below
+The following permissions should be assigned, **current limitations as of August 2024** are included below
 ```
 Reader
 Security Reader
@@ -119,6 +119,8 @@ The [Reader](https://docs.microsoft.com/en-us/azure/role-based-access-control/bu
 ### SharePoint
 **Note: It is not recommended that this be included unless extreme care is taken**
 - SharePoint Administrator
+### Device Codes
+It was noted that recent changes to Conditional Acces Policies as of Feburary 2024 Microsoft recommends disabling the use of Device Codes as per [here](https://learn.microsoft.com/en-us/entra/identity/conditional-access/how-to-policy-authentication-flows) article. 
 ***
 ## Google Cloud
 1. Create a new account against the Google Workspace.
