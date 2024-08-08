@@ -93,22 +93,21 @@ Security Reader
 Global Reader
 ```
 ### Azure Subscriptions
-The following permissions should be assigned, **current limitations as of August 2023** are included below
+The following permissions should be assigned, **current limitations as of July 2024** are included below
 ```
 Reader
 Security Reader
 ```
 ### Built-in Role Limitations
 #### Global Reader
-[Global Reader](https://docs.microsoft.com/en-us/azure/active-directory/roles/permissions-reference#global-reader) role has a few limitations right now:
-* [OneDrive admin center](https://admin.onedrive.com/) - OneDrive admin center does not support the Global Reader role
-* [Microsoft 365 admin center](https://admin.microsoft.com/Adminportal/Home#/homepage) - Global Reader can't read integrated apps. You won't find the Integrated apps tab under Settings in the left pane of Microsoft 365 admin center.
-* [Office Security & Compliance Center](https://sip.protection.office.com/homepage) - Global Reader can't read SCC audit logs, do content search, or see Secure Score. **Note: This appears to be addressed with the [Security Reader](https://docs.microsoft.com/en-us/azure/active-directory/roles/permissions-reference#security-reader) Role**
-* [Teams admin center](https://admin.teams.microsoft.com/) - Global Reader cannot read Teams lifecycle, Analytics & reports, IP phone device management, and App catalog. For more information, see [Use Microsoft Teams administrator roles to manage Teams](https://docs.microsoft.com/en-us/microsoftteams/using-admin-roles).
-* [Privileged Access Management (PAM)](https://docs.microsoft.com/en-us/office365/securitycompliance/privileged-access-management-overview) doesn't support the Global Reader role. **Note: This appears to be addressed with the [Security Reader](https://docs.microsoft.com/en-us/azure/active-directory/roles/permissions-reference#security-reader) Role**
-* [Azure Information Protection](https://docs.microsoft.com/en-us/azure/information-protection/what-is-information-protection) - Global Reader is supported [for central reporting](https://docs.microsoft.com/en-us/azure/information-protection/reports-aip) only, and when your Azure AD organization isn't on the [unified labeling platform](https://docs.microsoft.com/en-us/azure/information-protection/faqs#how-can-i-determine-if-my-tenant-is-on-the-unified-labeling-platform).
-* [SharePoint](https://admin.microsoft.com/sharepoint) - Global Reader currently can't access SharePoint using PowerShell.
-* [Power Platform admin center](https://admin.powerplatform.microsoft.com/) - Global Reader is not yet supported in the Power Platform admin center.
+* OneDrive admin center - OneDrive admin center does not support the Global Reader role
+* [Microsoft 365 Defender portal](https://learn.microsoft.com/en-us/microsoft-365/security/defender/microsoft-365-defender-portal) - Global Reader can't read SCC audit logs, do content search, or see Secure Score.
+* [Teams admin center](https://learn.microsoft.com/en-us/microsoftteams/manage-teams-in-modern-portal) - Global Reader cannot read Teams lifecycle, Analytics & reports, IP phone device management, and App catalog. For more information, see [Use Microsoft Teams administrator roles to manage Teams](https://learn.microsoft.com/en-us/microsoftteams/using-admin-roles).
+* [Privileged Access Management](https://learn.microsoft.com/en-us/microsoft-365/compliance/privileged-access-management) doesn't support the Global Reader role.
+* [Azure Information Protection](https://learn.microsoft.com/en-us/azure/information-protection/what-is-information-protection) - Global Reader is supported [for central reporting](https://learn.microsoft.com/en-us/azure/information-protection/reports-aip) only, and when your Microsoft Entra organization isn't on the [unified labeling platform](https://learn.microsoft.com/en-us/azure/information-protection/faqs#how-can-i-determine-if-my-tenant-is-on-the-unified-labeling-platform).
+* [SharePoint](https://learn.microsoft.com/en-us/sharepoint/get-started-new-admin-center) - Global Reader has read access to SharePoint Online PowerShell cmdlets and Read APIs.
+* [Power Platform admin center](https://learn.microsoft.com/en-us/power-platform/admin/admin-documentation) - Global Reader is not yet supported in the Power Platform admin center.
+* Microsoft Purview doesn't support the Global Reader role.
 #### Reader
 The [Reader](https://docs.microsoft.com/en-us/azure/role-based-access-control/built-in-roles#reader) Role grants read resources of all types, except secrets.
 ### Power Portal/Apps
