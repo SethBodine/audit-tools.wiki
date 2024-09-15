@@ -12,32 +12,20 @@ cd /opt/prowler4/                 # Execution path
 # Gather Data
 ## AWS
 ```
-prowler aws -M csv json-asff json-ocsf --profile [profile] -r [region name - usually ap-southeast-2 for Sydney]
+prowler aws -M csv json-asff json-ocsf html --profile [profile] -r [region name - usually ap-southeast-2 for Sydney]
 ```
 ## Azure
 ```
-prowler azure --az-cli-auth -M csv json-asff json-ocsf {--subscription-ids [subscription id] ...} # --subscription-ids argument is optional
+prowler azure --az-cli-auth -M csv json-asff json-ocsf html {--subscription-ids [subscription id] ...} # --subscription-ids argument is optional
 ```
 ## GCP
 ```
-prowler gcp  -M csv json-asff json-ocsf 
+prowler gcp  -M csv json-asff json-ocsf html
 ```
 ## Kubernetes
 ```
-prowler kubernetes -M csv json-asff json-ocsf 
+prowler kubernetes -M csv json-asff json-ocsf html
 ```
-# Present Data
-1. Move appropriate output folder into /opt/prowler4 folder
-```
-# From Host
-podman cp [folder] audit-tools:/opt/prowler4/
-# In Container
-cd /opt/prowler4
-mv [folder] output
-```
-2. Execute `HOST=0.0.0.0 prowler dashboard`
-3. Navigate to [http://localhost:11666](http://localhost:11666) and browse data
-
 # Known Issue
 If you see `Killed` mid execution the podman container VM does not have enough resources - recreate the VM and add more ram
 ## Additional Information
