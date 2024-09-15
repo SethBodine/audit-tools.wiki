@@ -12,7 +12,7 @@ cd /opt/prowler4/                 # Execution path
 # Gather Data
 ## AWS
 ```
-prowler aws -M csv json-asff json-ocsf html --profile [profile] -r [region name - usually ap-southeast-2 for Sydney]
+prowler aws -M csv json-asff json-ocsf html --profile [profile] --region [region name - usually ap-southeast-2 for Sydney]
 ```
 ## Azure
 ```
