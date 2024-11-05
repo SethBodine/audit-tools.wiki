@@ -27,6 +27,17 @@ powerpipe benchmark list | grep cis
 ```
 powerpipe benchmark run aws_compliance.benchmark.cis_v300 --output pps >[filename].pps
 ```
+## Run Benchmark and save to HTML file (Steampipe lok atm ick feel)
+>Note: Authentication is not handled by PowerPipe, authentication and subscription/account/project MUST be defined ahead of execution.
+```
+powerpipe benchmark run aws_compliance.benchmark.cis_v300 --output html >[filename].html
+```
+## Run Benchmark and save to text file (with colour)
+>Note: Authentication is not handled by PowerPipe, authentication and subscription/account/project MUST be defined ahead of execution.
+```
+unbuffer powerpipe benchmark run aws_compliance.benchmark.cis_v300 --output txt >[filename].txt
+```
+
 ## Report Files
 Report files will be generated in the current folder, move these to /output/ and then out of the container
 ## Review Report files
