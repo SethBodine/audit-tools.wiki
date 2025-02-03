@@ -85,4 +85,4 @@
 | [BlueHound](https://github.com/zeronetworks/BlueHound) | ![](https://img.shields.io/github/last-commit/zeronetworks/BlueHound) | BlueHound - pinpoint the security issues that actually matter. |
 | [CLZero](https://github.com/Moopinger/CLZero) | ![](https://img.shields.io/github/last-commit/Moopinger/CLZero) | A project for fuzzing HTTP/1.1 CL.0 Request Smuggling Attack Vectors | 
 | [cve-maker](https://github.com/msd0pe-1/cve-maker) | ![](https://img.shields.io/github/last-commit/msd0pe-1/cve-maker) | Tool to find CVEs and Exploits. |
-| [CloudPentestCheatsheets](https://github.com/dafthack/CloudPentestCheatsheets/) | ![](https://img.shields.io/github/last-commit/dafthack/CloudPentestCheatsheets/) | This repository contains a collection of cheatsheets put together for tools related to pentesting organizations that leverage cloud providers. |
+| [CloudPentestCheatsheets](https://github.com/dafthack/CloudPentestCheatsheets/) | ![](https://img.shields.io/github/last-commit/dafthack/CloudPentestCheatsheets) | This repository contains a collection of cheatsheets put together for tools related to pentesting organizations that leverage cloud providers. |
