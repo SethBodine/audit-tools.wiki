@@ -1,4 +1,4 @@
-# Using Prowler v4 (AWS, Azure, GCP, Kubernetes)
+# Using Prowler (AWS, Azure, GCP, Kubernetes)
 Python Virtual Environment has been set up - this contains python requirements 
 
 ## Updates
@@ -6,8 +6,8 @@ Prowler is updated when executing `. prowler4.sh` venv
 
 ## Prepare the environment 
 ```
-cd /opt/prowler4/                 # Execution path
-. prowler4.sh                     # activate the venv environment
+cd /opt/prowler/                 # Execution path
+. prowler.sh                     # activate the venv environment
 ```
 # Gather Data
 ## AWS
