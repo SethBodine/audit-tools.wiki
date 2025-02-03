@@ -31,6 +31,7 @@
 | --- | --- | --- |
 | [365 Inspect](https://github.com/soteria-security/365Inspect) | ![](https://img.shields.io/github/last-commit/soteria-security/365Inspect) | A PowerShell script that automates the security assessment of Microsoft Office 365 environments. |
 | [ScubaGear](https://github.com/cisagov/ScubaGear) | ![](https://img.shields.io/github/last-commit/cisagov/ScubaGear) | Automation to assess the state of your M365 tenant against CISA's baselines. (untested) |
+| [AADInternals](https://aadinternals.com/aadinternals/) | | AADInternals and AADInternals-Endpoints toolkits are PowerShell modules containing tools for administering and hacking Entra ID (ex. Azure AD), Office 365, and Entra ID related endpoints |
 
 # AD Tools
 | URL | Last Commit | Comments|
@@ -84,3 +85,4 @@
 | [BlueHound](https://github.com/zeronetworks/BlueHound) | ![](https://img.shields.io/github/last-commit/zeronetworks/BlueHound) | BlueHound - pinpoint the security issues that actually matter. |
 | [CLZero](https://github.com/Moopinger/CLZero) | ![](https://img.shields.io/github/last-commit/Moopinger/CLZero) | A project for fuzzing HTTP/1.1 CL.0 Request Smuggling Attack Vectors | 
 | [cve-maker](https://github.com/msd0pe-1/cve-maker) | ![](https://img.shields.io/github/last-commit/msd0pe-1/cve-maker) | Tool to find CVEs and Exploits. |
+| [CloudPentestCheatsheets](https://github.com/dafthack/CloudPentestCheatsheets/) | ![](https://img.shields.io/github/last-commit/dafthack/CloudPentestCheatsheets/) | This repository contains a collection of cheatsheets put together for tools related to pentesting organizations that leverage cloud providers. |
