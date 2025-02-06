@@ -127,4 +127,44 @@ It was noted that recent changes to Conditional Acces Policies as of Feburary 20
 2. Assign Super Admin role to the account.
 3. Ensure that 2FA is configure at the initial login, this may be require a screen share session to scan a QR Code.
 
+## Oracle Cloud
+
+1. Create a new Group named `Audit-Group` 
+2. Create a new Policy statement and assign it to `Audit-Group` 
+```
+allow group '`Audit-Group`' to read all-resources in tenancy
+allow group '`Audit-Group`' to manage api-keys in tenancy where target.resource.id = request.user.id
+```
+3. Create an identity (either in the a local auth domain, or a remote SSO platform) and assign to the group `Audit-Group` 
+4. Login as the new account, and create an API Key pair and store the private key securely for use with the CLI client
+
+## Alibaba Cloud
+### Policy Based Configuration
+
+1. Create a new Group named `Audit-Group` 
+
+2. Create a new Policy and assign it to `Audit-Group` with the following json
+```
+{
+    "Version": "1",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "*:Get",
+                "*:Audit",
+                "*:Describe*",
+                "*:Query*",
+                "*:List*"
+            ],
+            "Resource": "*"
+        }
+    ]
+}
+```
+
+### Role Based Configuration (may not be supported by tools)
+
+TBC
+
 _**Note: Ensure that this account is disabled as soon as the review is complete, and as there is a risk of changes being introduced, proceed with caution**_
