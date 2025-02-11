@@ -151,8 +151,8 @@ allow group '`Audit-Group`' to manage api-keys in tenancy where target.resource.
         {
             "Effect": "Allow",
             "Action": [
-                "*:Get",
-                "*:Audit",
+                "*:Get*",
+                "*:Audit*",
                 "*:Describe*",
                 "*:Query*",
                 "*:List*"
