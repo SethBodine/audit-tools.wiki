@@ -18,11 +18,11 @@ podman machine start    # only use if --now wasn't used, can be used to start th
 # Start the Container
 ## Mount local ~/Documents to /output in the container
 ```
-curl -fsSL https://raw.githubusercontent.com/your-repo/audit-tools/main/audit-launch.sh | sh
+curl -fsSL https://raw.githubusercontent.com/SethBodine/audit-tools/main/pm-init.sh | sh
 ```
 ## Mount local /tmp to /output in the container
 ```
-AUDIT_OUTPUT_DIR="/tmp" curl -fsSL https://raw.githubusercontent.com/your-repo/audit-tools/main/audit-launch.sh | sh
+AUDIT_OUTPUT_DIR="/tmp" curl -fsSL https://raw.githubusercontent.com/SethBodine/audit-tools/main/pm-init.sh | sh
 ```
 
 More reading can be found [https://docs.podman.io/en/latest/markdown/podman-cp.1.html](here) regarding podman cp
