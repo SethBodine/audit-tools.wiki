@@ -15,8 +15,13 @@ podman machine start    # only use if --now wasn't used, can be used to start th
 ```
 > Note: Drive Mapping is now supported and available as part of the below execution. Container storage is still **NOT** persistant. 
 
-# Setup and run specifing ~/Documents as mounted to /output in the container
+# Setup and run leveraging local ~/Documents as mounted to /output in the container
 ```
-AUDIT_OUTPUT_DIR="~/Documents" curl -fsSL https://raw.githubusercontent.com/your-repo/audit-tools/main/audit-launch.sh | sh
+curl -fsSL https://raw.githubusercontent.com/your-repo/audit-tools/main/audit-launch.sh | sh
 ```
+# Setup and run leveraging custom local path /tmp as mounted to /output in the container
+```
+AUDIT_OUTPUT_DIR="/tmp" curl -fsSL https://raw.githubusercontent.com/your-repo/audit-tools/main/audit-launch.sh | sh
+```
+
 More reading can be found [https://docs.podman.io/en/latest/markdown/podman-cp.1.html](here) regarding podman cp
