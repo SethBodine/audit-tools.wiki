@@ -6,7 +6,7 @@ grype is updated at build of the container image
 ## Prepare the environment
 None required
 
-## scan dockerhub
+## examples tbc
 ```
 grype
 ```
