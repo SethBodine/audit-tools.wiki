@@ -28,5 +28,3 @@ tmp_fol=$(mktemp -d)
 wget https://raw.githubusercontent.com/SethBodine/audit-tools/main/pm-init.sh -O ${tmp_fol}/pm-init.sh
 AUDIT_OUTPUT_DIR="/tmp" bash ${tmp_fol}/pm-init.sh
 ```
-
-More reading can be found [https://docs.podman.io/en/latest/markdown/podman-cp.1.html](here) regarding podman cp
