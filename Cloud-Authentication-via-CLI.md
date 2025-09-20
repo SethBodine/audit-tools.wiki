@@ -60,3 +60,9 @@ gcloud auth application-default login --no-launch-browser
 gcloud projects list
 gcloud config set project [PROJECT_ID]
 ```
+```
+## OCI
+### TBC
+```
+Steps are rather complicated - tbc
+```
