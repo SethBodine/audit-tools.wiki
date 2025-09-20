@@ -60,9 +60,23 @@ gcloud auth application-default login --no-launch-browser
 gcloud projects list
 gcloud config set project [PROJECT_ID]
 ```
-```
 ## OCI
 ### TBC
 ```
 Steps are rather complicated - tbc
+```
+## K8s Clusters
+### AKS
+```
+# Ensure logged into Azure
+sudo az aks install-cli
+az aks get-credentials -g [RESOURCE_GROUP_NAME] -n $[Cluster Name]
+kubelogin convert-kubeconfig -l azurecli
+kubectl get nodes
+```
+### EKS
+```
+# Ensure logged into AWS
+aws eks update-kubeconfig --region [region-code] --name [k8s cluster]
+kubectl get nodes
 ```
