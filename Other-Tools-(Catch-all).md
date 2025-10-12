@@ -1,11 +1,11 @@
 # Infrastructure as Code (IaC) 
-
 | URL | Last Commit | Comments|
 | --- | --- | --- |
 | [TerraformGoat](https://github.com/bridgecrewio/terragoat) | ![](https://img.shields.io/github/last-commit/bridgecrewio/terragoat) | TerraformGoat is HXSecurity research lab's "Vulnerable by Design" multi cloud deployment tool. |
 | [TerraGoat - Vulnerable Terraform Infrastructure](https://github.com/selefra/TerraformGoat) | ![](https://img.shields.io/github/last-commit/selefra/TerraformGoat) | TerraGoat is Bridgecrew's "Vulnerable by Design" Terraform repository. |
 | [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) | ![](https://img.shields.io/github/last-commit/madhuakula/kubernetes-goat) | Kubernetes Goat is a "Vulnerable by Design" cluster environment to learn and practice Kubernetes security using an interactive hands-on playground. |
 | [Kube-goat](https://github.com/ksoclabs/kube-goat) | ![](https://img.shields.io/github/last-commit/ksoclabs/kube-goat) | A deliberately vulnerable Kubernetes cluster. |
+| [Bad Pods](https://github.com/BishopFox/badPods) | ![](https://img.shields.io/github/last-commit/BishopFox/badPods) | A collection of manifests that will create pods with elevated privileges. |
 
 # Open Source Inteligence (OSINT)
 | URL | Last Commit | Comments|
@@ -25,6 +25,12 @@
 | [CloakQuest3r ](https://github.com/spyboy-productions/CloakQuest3r) | ![](https://img.shields.io/github/last-commit/spyboy-productions/CloakQuest3r) | Uncover the true IP address of websites safeguarded by Cloudflare & Others |
 | [WAF Bypass Tool](https://github.com/nemesida-waf/waf-bypass) | ![](https://img.shields.io/github/last-commit/nemesida-waf/waf-bypass) | Check your WAF before an attacker does |
 | [PIP-INTEL](https://github.com/emrekybs/Pip-Intel) | ![](https://img.shields.io/github/last-commit/emrekybs/Pip-Intel) | PIP-INTEL is an OSINT (Open Source Intelligence) tool designed using various open-source tools and pip packages. |
+| [gitGRAB](https://github.com/AnkhCorp/gitGRAB) | ![](https://img.shields.io/github/last-commit/AnkhCorp/gitGRAB) | This tool is designed to interact with the GitHub API and retrieve specific user details, repository information, and commit emails for a given user. |
+| [Octopii](https://github.com/redhuntlabs/Octopii) | ![](https://img.shields.io/github/last-commit/redhuntlabs/Octopii) | An AI-powered Personal Identifiable Information (PII) scanner. |
+| [hardCIDR](https://github.com/trustedsec/hardcidr) | ![](https://img.shields.io/github/last-commit/trustedsec/hardcidr) | hardCIDR is a Linux Bash script, but also functions under macOS. Your mileage may vary on other distros. The script with no specified options will query ARIN and a pool of BGP route servers. The route server is selected at random at runtime. |
+| [ExchangeFinder ](https://github.com/mhaskar/ExchangeFinder) | ![](https://img.shields.io/github/last-commit/mhaskar/ExchangeFinder) | Find Microsoft Exchange instance for a given domain and identify the exact version |
+| [RepoReaper](https://github.com/chaudharyarjun/RepoReaper) | ![](https://img.shields.io/github/last-commit/chaudharyarjun/RepoReaper) | RepoReaper is an automated tool crafted to meticulously scan and identify exposed .git repositories within specified domains and their subdomains. |
+| [OSTE-Web-Log-Analyzer](https://github.com/OSTEsayed/OSTE-Web-Log-Analyzer) | ![](https://img.shields.io/github/last-commit/OSTEsayed/OSTE-Web-Log-Analyzer) | OSTE WLA automate the process of analyzing web server logs with the Python Web Log Analyzer. |
 
 # M365 Tools
 | URL | Last Commit | Comments|
@@ -49,11 +55,15 @@
 | URL | Last Commit | Comments|
 | --- | --- | --- |
 | [KnowsMore](https://github.com/helviojunior/knowsmore) | ![](https://img.shields.io/github/last-commit/helviojunior/knowsmore) | Swiss Army tool for AD |
+| [Startup-SBOM](https://github.com/morpheuslord/Startup-SBOM) | ![](https://img.shields.io/github/last-commit/morpheuslord/Startup-SBOM) | A tool to reverse engineer and inspect the RPM and APT databases to list all the packages along with executables, service and versions. |
+
+
 
 # Incident Response Tools
 | URL | Last Commit | Comments|
 | --- | --- | --- |
 | [MS ICSpector](https://github.com/microsoft/ics-forensics-tools) | ![](https://img.shields.io/github/last-commit/microsoft/ics-forensics-tools) | Microsoft ICSpector (ICS Forensics Tools framework) is an open-source forensics framework that enables the analysis of Industrial PLC metadata and project files. |
+| [AttackGen](https://github.com/mrwadams/attackgen) | ![](https://img.shields.io/github/last-commit/mrwadams/attackgen) | AttackGen is a cybersecurity incident response testing tool that leverages the power of large language models and the comprehensive MITRE ATT&CK framework. The tool generates tailored incident response scenarios based on user-selected threat actor groups and your organisation's details. |
 
 # Information / Cool Tools
 | URL | Last Commit | Comments|
@@ -73,6 +83,7 @@
 | [Galah](https://github.com/0x4D31/galah) | ![](https://img.shields.io/github/last-commit/0x4D31/galah) | Galah: An LLM-powered web honeypot. Wasting attackers' time with faker-than-ever HTTP responses! |
 | [C2 Tracker](https://github.com/montysecurity/C2-Tracker) | ![](https://img.shields.io/github/last-commit/montysecurity/C2-Tracker) | Live Feed of C2 servers, tools, and botnets |
 | [T-Pot](https://github.com/telekom-security/tpotce) | ![](https://img.shields.io/github/last-commit/telekom-security/tpotce) | 🍯 T-Pot - The All In One Multi Honeypot Platform 🐝 | 
+| [Cowrie](https://github.com/cowrie/cowrie) | ![](https://img.shields.io/github/last-commit/cowrie/cowrie) | Cowrie SSH/Telnet Honeypot https://docs.cowrie.org/ |
 
 # For the teams of red / blue/ purple
 | URL | Last Commit | Comments|
@@ -86,3 +97,11 @@
 | [CLZero](https://github.com/Moopinger/CLZero) | ![](https://img.shields.io/github/last-commit/Moopinger/CLZero) | A project for fuzzing HTTP/1.1 CL.0 Request Smuggling Attack Vectors | 
 | [cve-maker](https://github.com/msd0pe-1/cve-maker) | ![](https://img.shields.io/github/last-commit/msd0pe-1/cve-maker) | Tool to find CVEs and Exploits. |
 | [CloudPentestCheatsheets](https://github.com/dafthack/CloudPentestCheatsheets/) | ![](https://img.shields.io/github/last-commit/dafthack/CloudPentestCheatsheets) | This repository contains a collection of cheatsheets put together for tools related to pentesting organizations that leverage cloud providers. |
+| [SploitScan](https://github.com/xaitax/SploitScan) | ![](https://img.shields.io/github/last-commit/xaitax/SploitScan) | SploitScan is a sophisticated cybersecurity utility designed to provide detailed information on vulnerabilities and associated exploits. |
+| [Porch Pirate](https://github.com/MandConsultingGroup/porch-pirate) | ![](https://img.shields.io/github/last-commit/MandConsultingGroup/porch-pirate) | Porch Pirate is the most comprehensive Postman recon / OSINT client and framework that facilitates the automated discovery and exploitation of API endpoints and secrets committed to workspaces, collections, requests, users and teams. Porch Pirate can be used as a client or be incorporated into your own applications. |
+| [Above](https://github.com/caster0x00/Above) | ![](https://img.shields.io/github/last-commit/caster0x00/Above) |  Network Security Sniffer |
+| [headerpwn](https://github.com/devanshbatham/headerpwn) | ![](https://img.shields.io/github/last-commit/devanshbatham/headerpwn) | A fuzzer for finding anomalies and analyzing how servers respond to different HTTP headers |
+| [LOLSpoof](https://github.com/itaymigdal/LOLSpoof) | ![](https://img.shields.io/github/last-commit/itaymigdal/LOLSpoof) | An interactive shell to spoof some LOLBins command line |
+| [X-Recon](https://github.com/joshkar/X-Recon) | ![](https://img.shields.io/github/last-commit/joshkar/X-Recon) | A utility for detecting webpage inputs and conducting XSS scans. |
+| [SiCat](https://github.com/justakazh/sicat) | ![](https://img.shields.io/github/last-commit/justakazh/sicat) | The useful exploit finder |
+| [Hardening Meter](https://github.com/OfriOuzan/HardeningMeter) | ![](https://img.shields.io/github/last-commit/OfriOuzan/HardeningMeter) | HardeningMeter is an open-source Python tool carefully designed to comprehensively assess the security hardening of binaries and systems. |
