@@ -42,6 +42,6 @@ unbuffer powerpipe benchmark run aws_compliance.benchmark.cis_v300 --output txt 
 Report files will be generated in the current folder, move these to /output/ and then out of the container
 ## Review Report files
 ### Using PowerPipe dashboard
-1. Excute the following command in the container `powerpipe server`
+1. Excute the following command in the container `powerpipe server --listen network`
 2. Navigate to [http://localhost:9033/](http://localhost:9033/)
 3. Select "Open Snapshot" and select pps file exported earlier.
