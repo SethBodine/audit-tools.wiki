@@ -45,6 +45,11 @@ The Last Commit badge gives a quick indication of how recently each project was 
 | [ScubaGear](https://github.com/cisagov/ScubaGear) | ![](https://img.shields.io/github/last-commit/cisagov/ScubaGear) | Automation to assess the state of your M365 tenant against CISA's baselines. (untested) |
 | [AADInternals](https://aadinternals.com/aadinternals/) | | AADInternals and AADInternals-Endpoints toolkits are PowerShell modules containing tools for administering and hacking Entra ID (ex. Azure AD), Office 365, and Entra ID related endpoints |
 
+# AWS Tool List
+| URL | Last Commit | Comments|
+| --- | --- | --- |
+| [my-arsenal-of-aws-security-tools](https://github.com/toniblyx/my-arsenal-of-aws-security-tools) | ![](https://img.shields.io/github/last-commit/toniblyx/my-arsenal-of-aws-security-tools) | List of open source tools for AWS security: defensive, offensive, auditing, DFIR, etc.  |
+
 # AD Tools
 | URL | Last Commit | Comments|
 | --- | --- | --- |
@@ -62,8 +67,6 @@ The Last Commit badge gives a quick indication of how recently each project was 
 | --- | --- | --- |
 | [KnowsMore](https://github.com/helviojunior/knowsmore) | ![](https://img.shields.io/github/last-commit/helviojunior/knowsmore) | Swiss Army tool for AD |
 | [Startup-SBOM](https://github.com/morpheuslord/Startup-SBOM) | ![](https://img.shields.io/github/last-commit/morpheuslord/Startup-SBOM) | A tool to reverse engineer and inspect the RPM and APT databases to list all the packages along with executables, service and versions. |
-
-
 
 # Incident Response Tools
 | URL | Last Commit | Comments|
