@@ -1,3 +1,9 @@
+# Other Tools
+
+A curated list of external tools that are not included in the container but are relevant to cloud security assessments. These are provided as references — review each project before use and verify they are still actively maintained.
+
+The Last Commit badge gives a quick indication of how recently each project was updated.
+
 # Infrastructure as Code (IaC) 
 | URL | Last Commit | Comments|
 | --- | --- | --- |
