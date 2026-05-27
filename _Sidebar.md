@@ -24,4 +24,5 @@
 * [Using Gitleaks](Using-gitleaks)
 * [Using betterleaks](Using-betterleaks)
 * [Using Polaris](Using-polaris)
+* [Using elbaph](Using-elbaph)
 * [Other Tools](Other-Tools-(Catch-all))
